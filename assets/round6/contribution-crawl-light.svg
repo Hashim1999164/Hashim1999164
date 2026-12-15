@@ -105,44 +105,9 @@
   <rect x="1044" y="60" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1070" y="60" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1096" y="60" width="22" height="22" rx="2" fill="#ebedf0"/>
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.5341" dur="22.00s" repeatCount="indefinite" calcMode="discrete"/>
-    
-    <g id="ghost-42-1">
-      <!-- Ghost body -->
-      <path d="
-        M 1097.1 71
-        Q 1097.1 61.1 1107 61.1
-        Q 1116.9 61.1 1116.9 71
-        L 1116.9 78.92
-        Q 1113.93 75.95 1111.95 78.92
-        Q 1109.475 81.89 1107 78.92
-        Q 1104.525 75.95 1102.05 78.92
-        Q 1100.07 81.89 1097.1 78.92
-        Z
-      " fill="#ff0000">
-        <animate attributeName="d" dur="0.3s" repeatCount="indefinite" values="
-          M 1097.1 71 Q 1097.1 61.1 1107 61.1 Q 1116.9 61.1 1116.9 71 L 1116.9 78.92 Q 1113.93 75.95 1111.95 78.92 Q 1109.475 81.89 1107 78.92 Q 1104.525 75.95 1102.05 78.92 Q 1100.07 81.89 1097.1 78.92 Z;
-          M 1097.1 71 Q 1097.1 61.1 1107 61.1 Q 1116.9 61.1 1116.9 71 L 1116.9 78.92 Q 1113.93 81.89 1111.95 78.92 Q 1109.475 75.95 1107 78.92 Q 1104.525 81.89 1102.05 78.92 Q 1100.07 75.95 1097.1 78.92 Z;
-          M 1097.1 71 Q 1097.1 61.1 1107 61.1 Q 1116.9 61.1 1116.9 71 L 1116.9 78.92 Q 1113.93 75.95 1111.95 78.92 Q 1109.475 81.89 1107 78.92 Q 1104.525 75.95 1102.05 78.92 Q 1100.07 81.89 1097.1 78.92 Z
-        "/>
-      </path>
-      <!-- Eyes -->
-      <ellipse cx="1103.535" cy="70.01" rx="2.97" ry="3.564" fill="white"/>
-      <ellipse cx="1110.465" cy="70.01" rx="2.97" ry="3.564" fill="white"/>
-      <!-- Pupils -->
-      <circle cx="1103.9805000000001" cy="70.505" r="1.485" fill="#2020ff">
-        <animate attributeName="cx" dur="2s" repeatCount="indefinite" values="1102.7925;1104.2775000000001;1102.7925"/>
-      </circle>
-      <circle cx="1110.9105" cy="70.505" r="1.485" fill="#2020ff">
-        <animate attributeName="cx" dur="2s" repeatCount="indefinite" values="1109.7224999999999;1111.2075;1109.7224999999999"/>
-      </circle>
-    </g>
-  
-  </g>
   <rect x="1122" y="60" width="22" height="22" rx="2" fill="#ebedf0"/>
   <g opacity="0">
-    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.5727" dur="22.00s" repeatCount="indefinite" calcMode="discrete"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.5563" dur="21.75s" repeatCount="indefinite" calcMode="discrete"/>
     
     <g id="ghost-43-1">
       <!-- Ghost body -->
@@ -156,7 +121,7 @@
         Q 1130.525 75.95 1128.05 78.92
         Q 1126.07 81.89 1123.1 78.92
         Z
-      " fill="#ffb8ff">
+      " fill="#ff0000">
         <animate attributeName="d" dur="0.3s" repeatCount="indefinite" values="
           M 1123.1 71 Q 1123.1 61.1 1133 61.1 Q 1142.9 61.1 1142.9 71 L 1142.9 78.92 Q 1139.93 75.95 1137.95 78.92 Q 1135.475 81.89 1133 78.92 Q 1130.525 75.95 1128.05 78.92 Q 1126.07 81.89 1123.1 78.92 Z;
           M 1123.1 71 Q 1123.1 61.1 1133 61.1 Q 1142.9 61.1 1142.9 71 L 1142.9 78.92 Q 1139.93 81.89 1137.95 78.92 Q 1135.475 75.95 1133 78.92 Q 1130.525 81.89 1128.05 78.92 Q 1126.07 75.95 1123.1 78.92 Z;
@@ -227,20 +192,20 @@
   <rect x="1018" y="86" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1044" y="86" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1070" y="86" width="22" height="22" rx="2" fill="#9be9a8"/>
-  <rect x="1096" y="86" width="22" height="22" rx="2" fill="#9be9a8">
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.5136;0.5205;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+  <rect x="1096" y="86" width="22" height="22" rx="2" fill="#9be9a8"/>
+  <rect x="1122" y="86" width="22" height="22" rx="2" fill="#9be9a8">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.5356;0.5425;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
-  <rect x="1096" y="86" width="22" height="22" rx="2" fill="#ebedf0">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5136;0.5205;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+  <rect x="1122" y="86" width="22" height="22" rx="2" fill="#ebedf0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5356;0.5425;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
-  <rect x="1122" y="86" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1148" y="86" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1174" y="86" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1200" y="86" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1226" y="86" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1252" y="86" width="22" height="22" rx="2" fill="#ebedf0"/>
   <g opacity="0">
-    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.8273" dur="22.00s" repeatCount="indefinite" calcMode="discrete"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.8368" dur="21.75s" repeatCount="indefinite" calcMode="discrete"/>
     
     <g id="ghost-48-2">
       <!-- Ghost body -->
@@ -254,7 +219,7 @@
         Q 1260.525 101.95 1258.05 104.92
         Q 1256.07 107.89 1253.1 104.92
         Z
-      " fill="#00ffff">
+      " fill="#ffb8ff">
         <animate attributeName="d" dur="0.3s" repeatCount="indefinite" values="
           M 1253.1 97 Q 1253.1 87.1 1263 87.1 Q 1272.9 87.1 1272.9 97 L 1272.9 104.92 Q 1269.93 101.95 1267.95 104.92 Q 1265.475 107.89 1263 104.92 Q 1260.525 101.95 1258.05 104.92 Q 1256.07 107.89 1253.1 104.92 Z;
           M 1253.1 97 Q 1253.1 87.1 1263 87.1 Q 1272.9 87.1 1272.9 97 L 1272.9 104.92 Q 1269.93 107.89 1267.95 104.92 Q 1265.475 101.95 1263 104.92 Q 1260.525 107.89 1258.05 104.92 Q 1256.07 101.95 1253.1 104.92 Z;
@@ -277,7 +242,7 @@
   <rect x="1278" y="86" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1304" y="86" width="22" height="22" rx="2" fill="#ebedf0"/>
   <g opacity="0">
-    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.8773" dur="22.00s" repeatCount="indefinite" calcMode="discrete"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.8874" dur="21.75s" repeatCount="indefinite" calcMode="discrete"/>
     
     <g id="ghost-50-2">
       <!-- Ghost body -->
@@ -291,7 +256,7 @@
         Q 1312.525 101.95 1310.05 104.92
         Q 1308.07 107.89 1305.1 104.92
         Z
-      " fill="#ffb852">
+      " fill="#00ffff">
         <animate attributeName="d" dur="0.3s" repeatCount="indefinite" values="
           M 1305.1 97 Q 1305.1 87.1 1315 87.1 Q 1324.9 87.1 1324.9 97 L 1324.9 104.92 Q 1321.93 101.95 1319.95 104.92 Q 1317.475 107.89 1315 104.92 Q 1312.525 101.95 1310.05 104.92 Q 1308.07 107.89 1305.1 104.92 Z;
           M 1305.1 97 Q 1305.1 87.1 1315 87.1 Q 1324.9 87.1 1324.9 97 L 1324.9 104.92 Q 1321.93 107.89 1319.95 104.92 Q 1317.475 101.95 1315 104.92 Q 1312.525 107.89 1310.05 104.92 Q 1308.07 101.95 1305.1 104.92 Z;
@@ -355,7 +320,7 @@
   <rect x="1018" y="112" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1044" y="112" width="22" height="22" rx="2" fill="#ebedf0"/>
   <g opacity="0">
-    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.4250" dur="22.00s" repeatCount="indefinite" calcMode="discrete"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.4345" dur="21.75s" repeatCount="indefinite" calcMode="discrete"/>
     
     <g id="ghost-40-3">
       <!-- Ghost body -->
@@ -369,7 +334,7 @@
         Q 1052.525 127.94999999999999 1050.05 130.92
         Q 1048.07 133.89 1045.1 130.92
         Z
-      " fill="#ff0000">
+      " fill="#ffb852">
         <animate attributeName="d" dur="0.3s" repeatCount="indefinite" values="
           M 1045.1 123 Q 1045.1 113.1 1055 113.1 Q 1064.9 113.1 1064.9 123 L 1064.9 130.92 Q 1061.93 127.94999999999999 1059.95 130.92 Q 1057.475 133.89 1055 130.92 Q 1052.525 127.94999999999999 1050.05 130.92 Q 1048.07 133.89 1045.1 130.92 Z;
           M 1045.1 123 Q 1045.1 113.1 1055 113.1 Q 1064.9 113.1 1064.9 123 L 1064.9 130.92 Q 1061.93 133.89 1059.95 130.92 Q 1057.475 127.94999999999999 1055 130.92 Q 1052.525 133.89 1050.05 130.92 Q 1048.07 127.94999999999999 1045.1 130.92 Z;
@@ -390,10 +355,10 @@
   
   </g>
   <rect x="1070" y="112" width="22" height="22" rx="2" fill="#9be9a8">
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.4727;0.4795;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.4828;0.4897;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1070" y="112" width="22" height="22" rx="2" fill="#ebedf0">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4727;0.4795;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4828;0.4897;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1096" y="112" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1122" y="112" width="22" height="22" rx="2" fill="#ebedf0"/>
@@ -446,11 +411,46 @@
   <rect x="966" y="138" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="992" y="138" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1018" y="138" width="22" height="22" rx="2" fill="#ebedf0"/>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.3655" dur="21.75s" repeatCount="indefinite" calcMode="discrete"/>
+    
+    <g id="ghost-39-4">
+      <!-- Ghost body -->
+      <path d="
+        M 1019.1 149
+        Q 1019.1 139.1 1029 139.1
+        Q 1038.9 139.1 1038.9 149
+        L 1038.9 156.92
+        Q 1035.93 153.95 1033.95 156.92
+        Q 1031.475 159.89 1029 156.92
+        Q 1026.525 153.95 1024.05 156.92
+        Q 1022.07 159.89 1019.1 156.92
+        Z
+      " fill="#ff0000">
+        <animate attributeName="d" dur="0.3s" repeatCount="indefinite" values="
+          M 1019.1 149 Q 1019.1 139.1 1029 139.1 Q 1038.9 139.1 1038.9 149 L 1038.9 156.92 Q 1035.93 153.95 1033.95 156.92 Q 1031.475 159.89 1029 156.92 Q 1026.525 153.95 1024.05 156.92 Q 1022.07 159.89 1019.1 156.92 Z;
+          M 1019.1 149 Q 1019.1 139.1 1029 139.1 Q 1038.9 139.1 1038.9 149 L 1038.9 156.92 Q 1035.93 159.89 1033.95 156.92 Q 1031.475 153.95 1029 156.92 Q 1026.525 159.89 1024.05 156.92 Q 1022.07 153.95 1019.1 156.92 Z;
+          M 1019.1 149 Q 1019.1 139.1 1029 139.1 Q 1038.9 139.1 1038.9 149 L 1038.9 156.92 Q 1035.93 153.95 1033.95 156.92 Q 1031.475 159.89 1029 156.92 Q 1026.525 153.95 1024.05 156.92 Q 1022.07 159.89 1019.1 156.92 Z
+        "/>
+      </path>
+      <!-- Eyes -->
+      <ellipse cx="1025.535" cy="148.01" rx="2.97" ry="3.564" fill="white"/>
+      <ellipse cx="1032.465" cy="148.01" rx="2.97" ry="3.564" fill="white"/>
+      <!-- Pupils -->
+      <circle cx="1025.9805000000001" cy="148.505" r="1.485" fill="#2020ff">
+        <animate attributeName="cx" dur="2s" repeatCount="indefinite" values="1024.7925;1026.2775000000001;1024.7925"/>
+      </circle>
+      <circle cx="1032.9105" cy="148.505" r="1.485" fill="#2020ff">
+        <animate attributeName="cx" dur="2s" repeatCount="indefinite" values="1031.7224999999999;1033.2075;1031.7224999999999"/>
+      </circle>
+    </g>
+  
+  </g>
   <rect x="1044" y="138" width="22" height="22" rx="2" fill="#9be9a8">
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.4045;0.4114;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.4138;0.4207;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1044" y="138" width="22" height="22" rx="2" fill="#ebedf0">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4045;0.4114;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4138;0.4207;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1070" y="138" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1096" y="138" width="22" height="22" rx="2" fill="#9be9a8"/>
@@ -458,7 +458,7 @@
   <rect x="1148" y="138" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1174" y="138" width="22" height="22" rx="2" fill="#ebedf0"/>
   <g opacity="0">
-    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.1023" dur="22.00s" repeatCount="indefinite" calcMode="discrete"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.0805" dur="21.75s" repeatCount="indefinite" calcMode="discrete"/>
     
     <g id="ghost-45-4">
       <!-- Ghost body -->
@@ -538,13 +538,13 @@
   <rect x="940" y="164" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="966" y="164" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="992" y="164" width="22" height="22" rx="2" fill="#40c463"/>
-  <rect x="1018" y="164" width="22" height="22" rx="2" fill="#40c463"/>
-  <rect x="1044" y="164" width="22" height="22" rx="2" fill="#9be9a8">
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.3750;0.3818;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+  <rect x="1018" y="164" width="22" height="22" rx="2" fill="#40c463">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.3448;0.3517;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
-  <rect x="1044" y="164" width="22" height="22" rx="2" fill="#ebedf0">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3750;0.3818;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+  <rect x="1018" y="164" width="22" height="22" rx="2" fill="#ebedf0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3448;0.3517;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
+  <rect x="1044" y="164" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1070" y="164" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1096" y="164" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1122" y="164" width="22" height="22" rx="2" fill="#9be9a8"/>
@@ -556,6 +556,41 @@
   <rect x="1278" y="164" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1304" y="164" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1330" y="164" width="22" height="22" rx="2" fill="#ebedf0"/>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.9609" dur="21.75s" repeatCount="indefinite" calcMode="discrete"/>
+    
+    <g id="ghost-51-5">
+      <!-- Ghost body -->
+      <path d="
+        M 1331.1 175
+        Q 1331.1 165.1 1341 165.1
+        Q 1350.9 165.1 1350.9 175
+        L 1350.9 182.92
+        Q 1347.93 179.95 1345.95 182.92
+        Q 1343.475 185.89 1341 182.92
+        Q 1338.525 179.95 1336.05 182.92
+        Q 1334.07 185.89 1331.1 182.92
+        Z
+      " fill="#00ffff">
+        <animate attributeName="d" dur="0.3s" repeatCount="indefinite" values="
+          M 1331.1 175 Q 1331.1 165.1 1341 165.1 Q 1350.9 165.1 1350.9 175 L 1350.9 182.92 Q 1347.93 179.95 1345.95 182.92 Q 1343.475 185.89 1341 182.92 Q 1338.525 179.95 1336.05 182.92 Q 1334.07 185.89 1331.1 182.92 Z;
+          M 1331.1 175 Q 1331.1 165.1 1341 165.1 Q 1350.9 165.1 1350.9 175 L 1350.9 182.92 Q 1347.93 185.89 1345.95 182.92 Q 1343.475 179.95 1341 182.92 Q 1338.525 185.89 1336.05 182.92 Q 1334.07 179.95 1331.1 182.92 Z;
+          M 1331.1 175 Q 1331.1 165.1 1341 165.1 Q 1350.9 165.1 1350.9 175 L 1350.9 182.92 Q 1347.93 179.95 1345.95 182.92 Q 1343.475 185.89 1341 182.92 Q 1338.525 179.95 1336.05 182.92 Q 1334.07 185.89 1331.1 182.92 Z
+        "/>
+      </path>
+      <!-- Eyes -->
+      <ellipse cx="1337.535" cy="174.01" rx="2.97" ry="3.564" fill="white"/>
+      <ellipse cx="1344.465" cy="174.01" rx="2.97" ry="3.564" fill="white"/>
+      <!-- Pupils -->
+      <circle cx="1337.9805000000001" cy="174.505" r="1.485" fill="#2020ff">
+        <animate attributeName="cx" dur="2s" repeatCount="indefinite" values="1336.7925;1338.2775000000001;1336.7925"/>
+      </circle>
+      <circle cx="1344.9105" cy="174.505" r="1.485" fill="#2020ff">
+        <animate attributeName="cx" dur="2s" repeatCount="indefinite" values="1343.7224999999999;1345.2075;1343.7224999999999"/>
+      </circle>
+    </g>
+  
+  </g>
   <rect x="1356" y="164" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="4" y="190" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="30" y="190" width="22" height="22" rx="2" fill="#9be9a8"/>
@@ -597,7 +632,7 @@
   <rect x="966" y="190" width="22" height="22" rx="2" fill="#30a14e"/>
   <rect x="992" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
   <g opacity="0">
-    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.3045" dur="22.00s" repeatCount="indefinite" calcMode="discrete"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.2851" dur="21.75s" repeatCount="indefinite" calcMode="discrete"/>
     
     <g id="ghost-38-6">
       <!-- Ghost body -->
@@ -611,7 +646,7 @@
         Q 1000.525 205.95 998.05 208.92
         Q 996.07 211.89 993.1 208.92
         Z
-      " fill="#00ffff">
+      " fill="#ffb852">
         <animate attributeName="d" dur="0.3s" repeatCount="indefinite" values="
           M 993.1 201 Q 993.1 191.1 1003 191.1 Q 1012.9 191.1 1012.9 201 L 1012.9 208.92 Q 1009.93 205.95 1007.95 208.92 Q 1005.475 211.89 1003 208.92 Q 1000.525 205.95 998.05 208.92 Q 996.07 211.89 993.1 208.92 Z;
           M 993.1 201 Q 993.1 191.1 1003 191.1 Q 1012.9 191.1 1012.9 201 L 1012.9 208.92 Q 1009.93 211.89 1007.95 208.92 Q 1005.475 205.95 1003 208.92 Q 1000.525 211.89 998.05 208.92 Q 996.07 205.95 993.1 208.92 Z;
@@ -633,70 +668,35 @@
   </g>
   <rect x="1018" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1044" y="190" width="22" height="22" rx="2" fill="#9be9a8">
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.2727;0.2795;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.2529;0.2598;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1044" y="190" width="22" height="22" rx="2" fill="#ebedf0">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2727;0.2795;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2529;0.2598;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1070" y="190" width="22" height="22" rx="2" fill="#40c463">
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.2432;0.2500;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.2230;0.2299;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1070" y="190" width="22" height="22" rx="2" fill="#ebedf0">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2432;0.2500;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2230;0.2299;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1096" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1122" y="190" width="22" height="22" rx="2" fill="#40c463">
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.2023;0.2091;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.1816;0.1885;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1122" y="190" width="22" height="22" rx="2" fill="#ebedf0">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2023;0.2091;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1816;0.1885;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1148" y="190" width="22" height="22" rx="2" fill="#9be9a8">
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.1727;0.1795;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.1517;0.1586;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1148" y="190" width="22" height="22" rx="2" fill="#ebedf0">
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1727;0.1795;0.999;1" dur="22.00s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1517;0.1586;0.999;1" dur="21.75s" repeatCount="indefinite" calcMode="linear"/>
   </rect>
   <rect x="1174" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1200" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1226" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1252" y="190" width="22" height="22" rx="2" fill="#9be9a8"/>
   <rect x="1278" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0010;0.9614" dur="22.00s" repeatCount="indefinite" calcMode="discrete"/>
-    
-    <g id="ghost-49-6">
-      <!-- Ghost body -->
-      <path d="
-        M 1279.1 201
-        Q 1279.1 191.1 1289 191.1
-        Q 1298.9 191.1 1298.9 201
-        L 1298.9 208.92
-        Q 1295.93 205.95 1293.95 208.92
-        Q 1291.475 211.89 1289 208.92
-        Q 1286.525 205.95 1284.05 208.92
-        Q 1282.07 211.89 1279.1 208.92
-        Z
-      " fill="#ffb852">
-        <animate attributeName="d" dur="0.3s" repeatCount="indefinite" values="
-          M 1279.1 201 Q 1279.1 191.1 1289 191.1 Q 1298.9 191.1 1298.9 201 L 1298.9 208.92 Q 1295.93 205.95 1293.95 208.92 Q 1291.475 211.89 1289 208.92 Q 1286.525 205.95 1284.05 208.92 Q 1282.07 211.89 1279.1 208.92 Z;
-          M 1279.1 201 Q 1279.1 191.1 1289 191.1 Q 1298.9 191.1 1298.9 201 L 1298.9 208.92 Q 1295.93 211.89 1293.95 208.92 Q 1291.475 205.95 1289 208.92 Q 1286.525 211.89 1284.05 208.92 Q 1282.07 205.95 1279.1 208.92 Z;
-          M 1279.1 201 Q 1279.1 191.1 1289 191.1 Q 1298.9 191.1 1298.9 201 L 1298.9 208.92 Q 1295.93 205.95 1293.95 208.92 Q 1291.475 211.89 1289 208.92 Q 1286.525 205.95 1284.05 208.92 Q 1282.07 211.89 1279.1 208.92 Z
-        "/>
-      </path>
-      <!-- Eyes -->
-      <ellipse cx="1285.535" cy="200.01" rx="2.97" ry="3.564" fill="white"/>
-      <ellipse cx="1292.465" cy="200.01" rx="2.97" ry="3.564" fill="white"/>
-      <!-- Pupils -->
-      <circle cx="1285.9805000000001" cy="200.505" r="1.485" fill="#2020ff">
-        <animate attributeName="cx" dur="2s" repeatCount="indefinite" values="1284.7925;1286.2775000000001;1284.7925"/>
-      </circle>
-      <circle cx="1292.9105" cy="200.505" r="1.485" fill="#2020ff">
-        <animate attributeName="cx" dur="2s" repeatCount="indefinite" values="1291.7224999999999;1293.2075;1291.7224999999999"/>
-      </circle>
-    </g>
-  
-  </g>
   <rect x="1304" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1330" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
   <rect x="1356" y="190" width="22" height="22" rx="2" fill="#ebedf0"/>
@@ -718,8 +718,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.1636;0.1795"
-          dur="22.00s" 
+          keyTimes="0;0.1425;0.1586"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -743,8 +743,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.1932;0.2091"
-          dur="22.00s" 
+          keyTimes="0;0.1724;0.1885"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -768,8 +768,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.2341;0.2500"
-          dur="22.00s" 
+          keyTimes="0;0.2138;0.2299"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -793,8 +793,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.2636;0.2795"
-          dur="22.00s" 
+          keyTimes="0;0.2437;0.2598"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -802,7 +802,7 @@
   
   </g>
   <!-- Wall Break 5 -->
-  <g transform="translate(1055, 175)">
+  <g transform="translate(1029, 175)">
     
     <!-- Pixel art slash animation -->
     <g transform="rotate(-135)">
@@ -818,8 +818,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.3659;0.3818"
-          dur="22.00s" 
+          keyTimes="0;0.3356;0.3517"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -830,7 +830,7 @@
   <g transform="translate(1055, 149)">
     
     <!-- Pixel art slash animation -->
-    <g transform="rotate(-135)">
+    <g transform="rotate(-45)">
       <image 
         href="data:image/gif;base64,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"
         x="-27.5"
@@ -843,8 +843,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.3955;0.4114"
-          dur="22.00s" 
+          keyTimes="0;0.4046;0.4207"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -868,8 +868,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.4636;0.4795"
-          dur="22.00s" 
+          keyTimes="0;0.4736;0.4897"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -877,7 +877,7 @@
   
   </g>
   <!-- Wall Break 8 -->
-  <g transform="translate(1107, 97)">
+  <g transform="translate(1133, 97)">
     
     <!-- Pixel art slash animation -->
     <g transform="rotate(-135)">
@@ -893,8 +893,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.5045;0.5205"
-          dur="22.00s" 
+          keyTimes="0;0.5264;0.5425"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -918,8 +918,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.1023;0.1182"
-          dur="22.00s" 
+          keyTimes="0;0.0805;0.0966"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -943,8 +943,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.3045;0.3205"
-          dur="22.00s" 
+          keyTimes="0;0.2851;0.3011"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -952,6 +952,31 @@
   
   </g>
   <!-- Battle 3 -->
+  <g transform="translate(1029, 149)">
+    
+    <!-- Pixel art slash animation -->
+    <g transform="rotate(-135)">
+      <image 
+        href="data:image/gif;base64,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"
+        x="-27.5"
+        y="-27.5"
+        width="55"
+        height="55"
+        image-rendering="pixelated"
+        style="image-rendering: pixelated; image-rendering: crisp-edges;"
+        opacity="0"
+      >
+        <animate attributeName="opacity" 
+          values="0;1;0" 
+          keyTimes="0;0.3655;0.3816"
+          dur="21.75s" 
+          repeatCount="indefinite"
+          calcMode="discrete"/>
+      </image>
+    </g>
+  
+  </g>
+  <!-- Battle 4 -->
   <g transform="translate(1055, 123)">
     
     <!-- Pixel art slash animation -->
@@ -968,16 +993,16 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.4250;0.4409"
-          dur="22.00s" 
+          keyTimes="0;0.4345;0.4506"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
     </g>
   
   </g>
-  <!-- Battle 4 -->
-  <g transform="translate(1107, 71)">
+  <!-- Battle 5 -->
+  <g transform="translate(1133, 71)">
     
     <!-- Pixel art slash animation -->
     <g transform="rotate(-135)">
@@ -993,33 +1018,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.5341;0.5500"
-          dur="22.00s" 
-          repeatCount="indefinite"
-          calcMode="discrete"/>
-      </image>
-    </g>
-  
-  </g>
-  <!-- Battle 5 -->
-  <g transform="translate(1133, 71)">
-    
-    <!-- Pixel art slash animation -->
-    <g transform="rotate(-45)">
-      <image 
-        href="data:image/gif;base64,R0lGODlhgACAAKIHAP/jQf+LH/VCEPiEY/doQPhxTP///////yH/C05FVFNDQVBFMi4wAwEAAAAh+QQJAAAHACwAAAAAgACAAAAD/3i63P4wykmrvTjrzbv/YCiOZGmeaKqubOu+cCzPdG3feK7vfO//wKBwSCwaj8ikcslsOp/QqHRKrVqv2Kx2y+16v+CweEwum8/otHrNbrvf8Lh8Tq/b7/i8fs/v+/+AgYKDhIWGh4iJiouMjY6PkJGSUwCEAJeCl5pzlRGan5txmAuaAqYCoJ+inQenpgymqaxuArALtbexqm+vELgKp6C8vxSuu2y9FsajyMkPxK6ozGvOxcuzadXErbDR09nbDtvR0s3i3d3X1OHO497YZtWt4+nB32Xy2g3k92Sn++7q6YI3Rt68fQDt9QvzD6DDdKniNUz3MJe0UP4moqNoMUZiRoPcEsKSRdCLxo0Wf5Es2cXVM23lFKwsc6ldNAYrZdE8gFGnzJwsxwDNOamo0aNIkypdyrSp06dQo0qdSrWq1atYRSQAACH5BAkAAAcALAAAAACAAIAAAAP/eLrc/jDKSau9OOvNu/9gKI5kaZ5oqq5s675wLM90bd94ru987//AoHBILBqPyKRyyWw6n9CodEqtWq/YrHbL7Xq/4LB4TC6bz+i0es1uu9/wuHxOr9vv+LwuwA/oH32BfH8HgoaBdoeKgnWLjn6Jj4d3hwaWBpOUfZechnibnJeemqGdjJGloqd0fKmqq3KtrpiZcaCztXCys7Swbre4o7/Awb5qgbymxmeCya+IbH67zr3QadIB1MrWzMTawmV9hdqluWGM5OXgXoIAB+mu5lrtAPXwqfJXgfX89veh+ajs6+fPEoB/1bhNoUeQH6eD/xRJWdSQ4KWCBr8FLIJowmBFdwowQoy4LokfkAHqHWjYwKK7jKFGFlPYpGJLlgwsvXsoM17JMTpH9nP2s4zDhrw2hvk4VCfAokuZNjWw89kgo1KRXqqKqZA4MVlVhpxK1erVLkwnkH2pYFkbixcPev06x51DgxDnnpVjV2Y9pWzu4gUA9a3Iv24NHyZME85axHT5CjZYOPBUwGhcNqxsRrBDR2+QSop8rtDYzSndSWoDWu9AQrBjy55Nu7bt27hz697Nu7fv38CDCx9OvLjxMgkAACH5BAkAAAcALAAAAACAAIAAAAP/eLrc/jDKSau9OOvNu/9gKI5kaZ5oqq5s675wLM90bd94ru987//AoHBILBqPyKRyyWw6n9CodEqtWq/YrHbL7Xq/4LB4TC6bz+i0es0VuN/wuPzNZsABADc+P+/T03d7goOEeH5mbwAGi4yNhY98cWICCgKKjZiZmY9yYHp4mqGikJ1alJaiqaoGnG5blpersqGFf1WwsayEs7KEcFOnuIGQu7yLg7ZQlAd+fcSgvMjLTsF00wunzH6Ps9KA2rjFqoLJaMOD44audeDh0KPq13Wf6PB87Hb075p76/iV+lKR+4ct0T4DAhz1I1gQViM3mAYyDMQoIURGEgkaREiJ/2NCjOom4uJ4wGPEkPg2rnNl8WPGecLkMasEMk/KT/7sYDtmiJ3BnBBc9mRDD2jQhAvXFJV5VJdNQOGMRhAqNUwiS1WnOmXqSQ/WrE1RjjEYaQPEslZ/lrtw9l7XmGApuFyLhawktjnbxo2i7y4GrwV17X0Cl24Fr9OQur0Sb7BcrAX7cW1iqV0JwNgkM3zwaafmzQ0w63WsFBZAyZP/mT4dD3RoPKzRumYN7vPsSo1hGdao+85ujfFQ344cqXdq1Yi/ki7t7tfwdtKWqyHb+Dl04c/PLR5+7jfvvtKnY0V9/Gak4tbb9bYeh49sjTO9un+/uVqf9ABn4t/Pv7///xkABijggAQWaOCBCCao4IIMNujggxBGOEYCACH5BAkAAAcALAAAAACAAIAAAAP/eLrc/jDKSau9OOvNu/9gKI5kaZ5oqq5s675wLM90bd94ru987//AoHBILBqPyKRyyWw6n9CodEqtWq/YrHbL7Xq/4LB4TC6bz+i0es1uXwgEBTzu1szv+Py8vtD7/3tsgIOAaISHg2SIi4lejI+NWZCThVqBcpSTapAQenWEEnh8kQ+ifJh5E5enqKsOd6wMqRGwsX2ur3C2srqqvbsHv7TCtsSlxqx0vsrFzMPOo8i50J8Y0oIZuMDP2xba3dPgFN/it+W+58PptOvs7a/vpfEN1O318/j5svr8wf3/AAMKHEiwoMGDCBMqXMiwocOHECNKnEixosWLGDNq3MixDKPHjyBDihxJsiSQBAAh+QQJAAAHACwAAAAAgACAAAAD/3i63P4wykmrvTjrzbv/YCiOZGmeaKqubOu+cCzPdG3feK7vfO//wKBwSCwaj8ikcslsOicAwHMXjU5x1az0OtNquTKvF/zyBs5nK5mlRaeza1XW/YbHT1U6enw3RfUBYmp9In+AgluEIYZ0iIOKHYxujo+QG5J7lImWGgCHmpyReqChoo2CpSCep1+pqqOtrh+fVbKLsJu2HquTuQwFBQrAwboSpxPDycrLw6nHEszR0s2EvIG+DtPa03G9FNIb0Vd0FuDCwBzKTW7l2+ggyUloF+7iH+9E8xnU5/X4d/pSuAsHJGAMe0/O4DC3JIAPdfR0OBTyz8jEIcQsJqlYzFZExo4gQ4ocieIjyZMoU6pcybKly5cwY8qcSbOmzZs4c+rcybOnz59AgwodSrSo0aNIkypdyrSp06dQo0qdSrWq1atYs2rdyrWr169gw4odS7asWV0JAAAh+QQJAAAHACwAAAAAgACAAAAD/3i63P4wykmrvTjrzbv/YCiOZGmeaKqubOu+cCzPdG3feK7vfO//wKBwSCwaj8ikcskUGZ7QaLQZk1qvU+oJy+0atCEoYAEom88ArxS8yZLRcLMayrbQHfH8ef6tQ54PeoJofH4MgHiDinKFdYiJcQ1ji2lzYH2QZxWUfJh1ZgdjGZODnUqeDKIcqqWmWqofnK5DqAqwf1yBip2PjryPu79BtbhuEVi2er+9O8QPxnZWBwZ5y8xFdx5ccNbXw84d24zdOeDT5tpT3cjfK+uWPugk72qGGvReOvJb+F04+yj65YKBCmBAgexmGEyB8IpCfQ2l2bsQUeLEChUtXpSQcYcNi4UuOnrcyFGkN5KHTIL0o3KlL5Uoj7WMWQwmzQYtT6LM6VILz5s4cwJNOXOogp9GRRp9Rm8pxXpOP2SLSrWq1atYs2rdyrWr169gw4odS7as2bNo06pdy7at27dw48qdS7eu3bt48+rdy7ev37+AAwseTLiw4cOIEytezLix48eQI0senAAAIfkECQAABwAsAAAAAIAAgAAAA/94utz+MMpJq7046827/2AojmRpnmiqrmzrvnAsz3Rt33iu73zv/8CgcEgsGo/IpJIVaDqfzaXsCahaq4asFipNPbPX8FVLfnZHTbF6DSBnuWcPlMpeu+FxzJwxp9vvZnkUThd9aWqAhIJec2KJAYtMTohlipEqflaVUZcrmW2bnQ2GH5+hnYZ9HZNjW5x5qbGveoearpBnhnV7Dpa9tVi3Uo11a74KeKPAp0isV7IBarPIyQvOoG/TQpm8fFBh2qrK0bbZuEO1gRbc59bi7uTB5ujR6hp+7fDdB86JQfal0v0iBa+cgWM88oWgEy6Wu1bzREWgcuwbADy1AEmUwKr/oTN1GYVthJAun0UrikK6GknykMd4KAmpPKiNJT9yL41Z1GhzXJVpn57R8dez4EWTQWOy4lmUWsxxMMUMZVa0JNRdVNzQbOr0J1Jg0pZW4npTqDewYdNorTnSqr4wYMCpZdrzYztTcZViW9nU7jm8eb1GI1oXGKeT8gJPWqtw47XD1xIbkLs3W1/DuIJqFVr5zWWYMiN3noxydGOJj6No3gx37WfSRyEBZm2Qr00nsHVBpD16a+EAsGOL1kqmtm2WuIWuJg6bOdtLuPMS2828+vNI0XMjllyd+PVF2ZWi7U7eN3LgWsRH7V3e8m300me3d/0evvbx853/Li54fX796vXxt91/ALaV3X2tEUgXak240V+CCh4nyoHxQRihe4416GBsFl74XRwabnhRhx6eZ59i1F3oWYYnSkdiiQyGyJ8jKtI3oYwzpljjQSwyR8mOW/RI3I9ArogKjjmyp+KHSiApopJLntYFhUX+J+UwTlbZHpPNtKjlfFwWQeWXW17ZZZZkkmfmEV+kSWCYQEDhZoRrEjHmnOXBCQSeHtZ5BJ9WsgRod35GMiiPZDUwp56CFsloonQmWoJ3hUq6gZGWZqrpppx26umnoIYq6qiklmrqqaimquqqrLbq6quwxirrrLTWauutuMaRAAAh+QQJAAAHACwAAAAAgACAAAAD/3i63P4wykmrvTjrzbv/YCiOZGmeaKqubOu+cCzPdG3feK7vfO//wKBwSCwaj8ikcslsOp/QqHRKraoE1h02m9tybd4vTQAQ18jmmQCdjq3Lbdg7LgfA6S3yHX9Yn/R7fGEjgHwNgyBvdoYMfoR2gYaIHoqRgiSVjAuOIZmafZyJhZ+hH56apaajqJMcp4ypHZWWcWutGraQpLEbubqwvLizrMEZs7RptiK+i8C3xsPOhIDIZrbPGMfO2BfM1V/Xy9qCyp3jeOGi53Tp6pDN6OXu74YA8qrU31n2xdnrbXbuUfqXhl+/bgTNGJyWD0/Agwgb0jHILeI7fVQoMrzosOLdvF9xNIqTGNIjPnoTRX6EV1DlSoxSHkK04A0mFEgmB5JUKLMizYRW3uWUBbSK0KHC8tlscvGaTwnXLi5l0hTppglOOfI8KvBQLKfHpiqRSpGXU69gtXIh21Mg2Ldp1e5jWxauXbhSv9Bta7cuXrlG9/p9y5cw4CmCC8dVXFOskcQ470rtmzcoZK5ZyRo+fPPy5Kie2WYMTZp0zNKoPVtOzZrs1tap68GG/EnBbNG1Hdx2LNt07g+uf5dgKby48ePIkytfzry58+fQo0ufTr269evYs2vfzr279+/gw4sfryABACH5BAUAAAcALAAAAACAAIAAAAP/eLrc/jDKSau9OOvNu/9gKI5kaZ5oqq5s675wLM90bd94ru987//AoHBILBqPyKRyyWw6n9CodEqtWq/YrHbL7Xq/4LB4TC6bz+i0es1uu9/wOG8g79DrnDs+o99fBn1+FYGCE4CFFoeIFIqLEo2OEICEkQuTlRGXmA6aYJQjnV+fIqFeoyGlXacgqVyrH61akCaxWbMltVi3JLlWu7y/uq+wwVfFqMdVycTDU8t2vcrNec9S0R7X1tnU01CT3RrbT98r4k7kKuZM3+B86kvs6e9J7O0Y6LLxKPi29Sn8xurZS1QNnsCC7gYaOYjwz7wiDBsOekgkokRGFIVYzMiJWiOQjQCZKdQI0qOCkN5KorwnkIpKf9BgpnzZcsNBXzT1TYy4JecqlWJeMqB5xifINkZlyvG5qeamBhefSp1KtarVq1izat3KtavXr2DDih1LtqzZs2jTqjWbAAA7"
-        x="-27.5"
-        y="-27.5"
-        width="55"
-        height="55"
-        image-rendering="pixelated"
-        style="image-rendering: pixelated; image-rendering: crisp-edges;"
-        opacity="0"
-      >
-        <animate attributeName="opacity" 
-          values="0;1;0" 
-          keyTimes="0;0.5727;0.5886"
-          dur="22.00s" 
+          keyTimes="0;0.5563;0.5724"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -1043,8 +1043,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.8273;0.8432"
-          dur="22.00s" 
+          keyTimes="0;0.8368;0.8529"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -1068,8 +1068,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.8773;0.8932"
-          dur="22.00s" 
+          keyTimes="0;0.8874;0.9034"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -1077,10 +1077,10 @@
   
   </g>
   <!-- Battle 8 -->
-  <g transform="translate(1289, 201)">
+  <g transform="translate(1341, 175)">
     
     <!-- Pixel art slash animation -->
-    <g transform="rotate(135)">
+    <g transform="rotate(45)">
       <image 
         href="data:image/gif;base64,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"
         x="-27.5"
@@ -1093,8 +1093,8 @@
       >
         <animate attributeName="opacity" 
           values="0;1;0" 
-          keyTimes="0;0.9614;0.9773"
-          dur="22.00s" 
+          keyTimes="0;0.9609;0.9770"
+          dur="21.75s" 
           repeatCount="indefinite"
           calcMode="discrete"/>
       </image>
@@ -1106,9 +1106,9 @@
     <animateTransform 
       attributeName="transform" 
       type="translate"
-      values="1341.0 45.0;1341.0 71.0;1341.0 97.0;1341.0 123.0;1315.0 123.0;1289.0 123.0;1263.0 123.0;1237.0 123.0;1211.0 123.0;1211.0 149.0;1211.0 149.0;1185.0 149.0;1185.0 175.0;1185.0 201.0;1185.0 201.0;1159.0 201.0;1159.0 201.0;1133.0 201.0;1107.0 201.0;1107.0 201.0;1081.0 201.0;1081.0 201.0;1055.0 201.0;1029.0 201.0;1029.0 201.0;1003.0 201.0;1029.0 201.0;1055.0 201.0;1055.0 201.0;1055.0 175.0;1055.0 175.0;1055.0 149.0;1055.0 149.0;1055.0 123.0;1055.0 123.0;1081.0 123.0;1107.0 123.0;1107.0 123.0;1107.0 97.0;1107.0 97.0;1107.0 71.0;1107.0 71.0;1133.0 71.0;1107.0 71.0;1107.0 97.0;1107.0 123.0;1081.0 123.0;1055.0 123.0;1055.0 149.0;1055.0 175.0;1055.0 201.0;1081.0 201.0;1107.0 201.0;1133.0 201.0;1159.0 201.0;1185.0 201.0;1185.0 175.0;1185.0 149.0;1211.0 149.0;1211.0 123.0;1237.0 123.0;1263.0 123.0;1263.0 123.0;1263.0 97.0;1289.0 97.0;1289.0 97.0;1315.0 97.0;1315.0 123.0;1315.0 149.0;1315.0 175.0;1315.0 201.0;1315.0 201.0;1289.0 201.0"
-      keyTimes="0.0000;0.0114;0.0227;0.0341;0.0455;0.0568;0.0682;0.0795;0.0909;0.1023;0.1295;0.1409;0.1523;0.1636;0.1818;0.1932;0.2113;0.2227;0.2341;0.2522;0.2636;0.2818;0.2932;0.3045;0.3318;0.3432;0.3545;0.3659;0.3840;0.3955;0.4136;0.4250;0.4522;0.4636;0.4818;0.4932;0.5045;0.5227;0.5341;0.5613;0.5727;0.6000;0.6114;0.6227;0.6341;0.6455;0.6568;0.6682;0.6795;0.6909;0.7023;0.7136;0.7250;0.7364;0.7477;0.7591;0.7705;0.7818;0.7932;0.8045;0.8159;0.8273;0.8545;0.8659;0.8773;0.9045;0.9159;0.9273;0.9386;0.9500;0.9614;0.9886;1.0000"
-      dur="22.00s"
+      values="1367.0 123.0;1341.0 123.0;1315.0 123.0;1289.0 123.0;1263.0 123.0;1237.0 123.0;1211.0 123.0;1211.0 149.0;1211.0 149.0;1185.0 149.0;1185.0 175.0;1185.0 201.0;1185.0 201.0;1159.0 201.0;1159.0 201.0;1133.0 201.0;1107.0 201.0;1107.0 201.0;1081.0 201.0;1081.0 201.0;1055.0 201.0;1029.0 201.0;1029.0 201.0;1003.0 201.0;1029.0 201.0;1029.0 201.0;1029.0 175.0;1029.0 175.0;1029.0 149.0;1029.0 149.0;1055.0 149.0;1055.0 149.0;1055.0 123.0;1055.0 123.0;1081.0 123.0;1107.0 123.0;1133.0 123.0;1133.0 123.0;1133.0 97.0;1133.0 97.0;1133.0 71.0;1133.0 97.0;1133.0 123.0;1107.0 123.0;1081.0 123.0;1055.0 123.0;1055.0 149.0;1029.0 149.0;1029.0 175.0;1029.0 201.0;1055.0 201.0;1081.0 201.0;1107.0 201.0;1133.0 201.0;1159.0 201.0;1185.0 201.0;1185.0 175.0;1185.0 149.0;1211.0 149.0;1211.0 123.0;1237.0 123.0;1263.0 123.0;1263.0 123.0;1263.0 97.0;1289.0 97.0;1289.0 97.0;1315.0 97.0;1341.0 97.0;1341.0 123.0;1341.0 149.0;1341.0 149.0;1341.0 175.0"
+      keyTimes="0.0000;0.0115;0.0230;0.0345;0.0460;0.0575;0.0690;0.0805;0.1080;0.1195;0.1310;0.1425;0.1609;0.1724;0.1908;0.2023;0.2138;0.2321;0.2437;0.2620;0.2736;0.2851;0.3126;0.3241;0.3356;0.3540;0.3655;0.3931;0.4046;0.4229;0.4345;0.4620;0.4736;0.4919;0.5034;0.5149;0.5264;0.5448;0.5563;0.5839;0.5954;0.6069;0.6184;0.6299;0.6414;0.6529;0.6644;0.6759;0.6874;0.6989;0.7103;0.7218;0.7333;0.7448;0.7563;0.7678;0.7793;0.7908;0.8023;0.8138;0.8253;0.8368;0.8643;0.8759;0.8874;0.9149;0.9264;0.9379;0.9494;0.9609;0.9885;1.0000"
+      dur="21.75s"
       repeatCount="indefinite"
       calcMode="linear"
     />
@@ -1116,9 +1116,9 @@
       <animateTransform 
         attributeName="transform" 
         type="scale"
-        values="1 1;1 1;1 1;1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;-1 1;-1 1"
-        keyTimes="0.0000;0.0114;0.0227;0.0341;0.0455;0.0568;0.0682;0.0795;0.0909;0.1023;0.1295;0.1409;0.1523;0.1636;0.1818;0.1932;0.2113;0.2227;0.2341;0.2522;0.2636;0.2818;0.2932;0.3045;0.3318;0.3432;0.3545;0.3659;0.3840;0.3955;0.4136;0.4250;0.4522;0.4636;0.4818;0.4932;0.5045;0.5227;0.5341;0.5613;0.5727;0.6000;0.6114;0.6227;0.6341;0.6455;0.6568;0.6682;0.6795;0.6909;0.7023;0.7136;0.7250;0.7364;0.7477;0.7591;0.7705;0.7818;0.7932;0.8045;0.8159;0.8273;0.8545;0.8659;0.8773;0.9045;0.9159;0.9273;0.9386;0.9500;0.9614;0.9886;1.0000"
-        dur="22.00s"
+        values="-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;-1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1;1 1"
+        keyTimes="0.0000;0.0115;0.0230;0.0345;0.0460;0.0575;0.0690;0.0805;0.1080;0.1195;0.1310;0.1425;0.1609;0.1724;0.1908;0.2023;0.2138;0.2321;0.2437;0.2620;0.2736;0.2851;0.3126;0.3241;0.3356;0.3540;0.3655;0.3931;0.4046;0.4229;0.4345;0.4620;0.4736;0.4919;0.5034;0.5149;0.5264;0.5448;0.5563;0.5839;0.5954;0.6069;0.6184;0.6299;0.6414;0.6529;0.6644;0.6759;0.6874;0.6989;0.7103;0.7218;0.7333;0.7448;0.7563;0.7678;0.7793;0.7908;0.8023;0.8138;0.8253;0.8368;0.8643;0.8759;0.8874;0.9149;0.9264;0.9379;0.9494;0.9609;0.9885;1.0000"
+        dur="21.75s"
         repeatCount="indefinite"
         calcMode="discrete"
       />
