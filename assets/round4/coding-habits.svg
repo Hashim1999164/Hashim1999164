@@ -12,7 +12,7 @@
     <text x="28" y="78" font-size="13.5" fill="#58a6ff">500 recent indexed public default-branch non-merge commits · Aug 17 – Nov 30, 2026 · Asia/Karachi</text>
     <path d="M28 98H868" stroke="#30363d"/>
     <text x="28" y="132" font-size="15.5" fill="#8b949e">Most commits land on <tspan fill="#e6edf3" font-weight="700">Tuesday</tspan> (136 of 500)</text>
-    <text x="28" y="166" font-size="15.5" fill="#8b949e">Most common commit window: <tspan fill="#e6edf3" font-weight="700">00:00–02:59</tspan> (127 of 500)</text>
+    <text x="28" y="166" font-size="15.5" fill="#8b949e">Most common commit window: <tspan fill="#e6edf3" font-weight="700">00:00–02:59</tspan> (124 of 500)</text>
     <text x="28" y="200" font-size="15.5" fill="#8b949e"><tspan fill="#e6edf3" font-weight="700">58</tspan> active dates represented in this sample</text>
     <text x="28" y="234" font-size="15.5" fill="#8b949e">Median activity: <tspan fill="#e6edf3" font-weight="700">3 commits</tspan> per active date</text>
     <text x="552" y="126" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#8b949e">COMMITS BY WEEKDAY</text>
