@@ -1,7 +1,13 @@
 name: Metrics
 
 on:
+  schedule:
+    - cron: "15 5 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/metrics.yml"
 
 permissions:
   contents: write
