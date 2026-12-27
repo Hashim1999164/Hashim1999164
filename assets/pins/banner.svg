@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Pinned projects">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14081f"/>
+      <stop offset="55%" stop-color="#1d0f33"/>
+      <stop offset="100%" stop-color="#0b0614"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb703" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff4de" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff4d8d" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="1200" height="210" rx="28" fill="url(#bg)"/>
+  <circle cx="160" cy="40" r="70" fill="#ff4d8d" opacity="0.16" filter="url(#soft)">
+    <animate attributeName="cx" values="140;190;140" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1040" cy="170" r="80" fill="#2ee6c5" opacity="0.14" filter="url(#soft)">
+    <animate attributeName="cy" values="150;180;150" dur="6.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="36" r="46" fill="#ffb703" opacity="0.18" filter="url(#soft)">
+    <animate attributeName="r" values="40;54;40" dur="4.8s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="0" y="0" width="180" height="210" fill="url(#shine)" opacity="0.0">
+    <animate attributeName="x" values="-180;1200" dur="4.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0" dur="4.6s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Trebuchet MS, Avenir Next, Segoe UI, sans-serif">
+    <rect x="42" y="34" width="148" height="34" rx="17" fill="#ff4d8d"/>
+    <text x="116" y="57" text-anchor="middle" font-size="14" font-weight="800" fill="#fff4de" letter-spacing="2">PINNED</text>
+    <text x="42" y="118" font-size="52" font-weight="800" fill="#fff4de">Play the builds</text>
+    <text x="42" y="158" font-size="20" fill="#f0c9a0">Live star cards for the repos pinned here.</text>
+    <g transform="translate(860 58)">
+      <rect x="0" y="18" width="280" height="96" rx="24" fill="#2a140c"/>
+      <rect x="0" y="10" width="280" height="96" rx="24" fill="#ffb703"/>
+      <text x="140" y="52" text-anchor="middle" font-size="16" font-weight="800" fill="#1a0d08" letter-spacing="1.5">STAR BANK</text>
+      <text x="140" y="88" text-anchor="middle" font-size="36" font-weight="800" fill="#1a0d08">8
+        <animate attributeName="opacity" values="1;0.55;1" dur="1.8s" repeatCount="indefinite"/>
+      </text>
+    </g>
+  </g>
+  <g>
+    <path d="M812.00,37.00 L814.72,44.26 L822.46,44.60 L816.39,49.43 L818.47,56.90 L812.00,52.62 L805.53,56.90 L807.61,49.43 L801.54,44.60 L809.28,44.26 Z" fill="#ffb703">
+      <animateTransform attributeName="transform" type="rotate" values="0 812 48; 18 812 48; 0 812 48" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1168.00,159.00 L1170.22,164.94 L1176.56,165.22 L1171.59,169.17 L1173.29,175.28 L1168.00,171.78 L1162.71,175.28 L1164.41,169.17 L1159.44,165.22 L1165.78,164.94 Z" fill="#2ee6c5">
+      <animateTransform attributeName="transform" type="rotate" values="0 1168 168; -22 1168 168; 0 1168 168" dur="2.7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

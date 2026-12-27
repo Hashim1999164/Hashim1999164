@@ -1,0 +1,34 @@
+[
+  {
+    "name": "doorbell-js",
+    "description": "Verify Stripe, GitHub, Slack, Shopify, Clerk webhook signatures in Node.js. HMAC the raw bytes, not JSON.parse. Fixes express.json constructEvent failures.",
+    "url": "https://github.com/Hashim1999164/doorbell-js",
+    "stars": 3,
+    "forks": 0,
+    "watchers": 3,
+    "language": "TypeScript",
+    "lang_color": "#3178c6",
+    "topics": [
+      "github",
+      "hmac",
+      "javascript",
+      "nodejs"
+    ]
+  },
+  {
+    "name": "RufusAdvanced",
+    "description": "Rufus Advanced for macOS. Create bootable USB drives for Windows, macOS, and Linux, and download official OS installers from Apple, Microsoft, and Linux projects.",
+    "url": "https://github.com/Hashim1999164/RufusAdvanced",
+    "stars": 5,
+    "forks": 0,
+    "watchers": 0,
+    "language": "C",
+    "lang_color": "#555555",
+    "topics": [
+      "bootable-usb",
+      "createinstallmedia",
+      "iso",
+      "linux"
+    ]
+  }
+]

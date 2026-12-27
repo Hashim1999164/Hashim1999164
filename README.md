@@ -1,10 +1,23 @@
+<!-- PIN_WIDGETS_START -->
 <div align="center">
-  <img src="./assets/header.svg" alt="Hashim Khan, iOS App Developer" width="100%" />
+
+<img src="./assets/pins/banner.svg" width="100%" alt="Pinned projects arcade banner"/>
+
+<img src="./assets/pins/scoreboard.svg" width="100%" alt="Pinned repo star board"/>
+
+  <a href="https://github.com/Hashim1999164/doorbell-js"><img src="./assets/pins/card-doorbell-js.svg" width="48%" alt="doorbell-js pinned card, 3 stars"/></a>
+  <a href="https://github.com/Hashim1999164/RufusAdvanced"><img src="./assets/pins/card-rufusadvanced.svg" width="48%" alt="RufusAdvanced pinned card, 5 stars"/></a>
+
+</div>
+<!-- PIN_WIDGETS_END -->
+
+<div align="center">
+  <img src="./assets/header.svg" alt="Hashim Khan" width="100%" />
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=0A84FF&center=true&vCenter=true&width=900&lines=Hashim+Khan%2C+iOS+engineer;Swift%2C+UIKit%2C+SwiftUI;Shipping+live+App+Store+apps;Currently+at+Easypaisa)](https://hashimkhan.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=FFB703&center=true&vCenter=true&width=900&lines=Hashim+Khan;Pinned+builds+up+top;RufusAdvanced+and+doorbell-js;Open+source+on+GitHub)](https://github.com/Hashim1999164)
 
 <p>
   <a href="https://www.linkedin.com/in/hashim-khan-953180175/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -16,10 +29,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Now-Easypaisa_iOS-0A84FF?style=for-the-badge" alt="Now at Easypaisa"/>
-  <img src="https://img.shields.io/badge/Status-Available_for_hire-00C853?style=for-the-badge" alt="Available for hire"/>
   <img src="https://img.shields.io/badge/Location-Islamabad-0E1422?style=for-the-badge" alt="Islamabad"/>
-  <img src="https://img.shields.io/badge/Relocate-Yes-0E1422?style=for-the-badge" alt="Open to relocate"/>
   <img src="https://komarev.com/ghpvc/?username=Hashim1999164&label=Profile+views&color=0a84ff&style=for-the-badge" alt="Profile views"/>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Hashim1999164.Hashim1999164" alt="Visitors"/>
   <img src="https://estruyf-github.azurewebsites.net/api/VisitorHit?user=Hashim1999164&repo=Hashim1999164&countColor=%230A84FF" alt="Visitor hit"/>
@@ -30,10 +40,10 @@
   <a href="https://github.com/Hashim1999164?tab=repositories"><img src="https://img.shields.io/github/public-repos/Hashim1999164?label=Public+repos&style=for-the-badge&color=0a84ff" alt="Public repos"/></a>
   <img src="https://img.shields.io/github/stars/Hashim1999164?label=Stars" alt="stars"/>
   <img src="https://img.shields.io/static/v1?label=iOS&message=Swift&color=0A84FF" alt="iOS Swift"/>
-  <img src="https://img.shields.io/static/v1?label=App%20Store&message=Live&color=30D158" alt="App Store live"/>
+  <img src="https://img.shields.io/static/v1?label=Pinned&message=Live&color=FFB703" alt="Pinned live"/>
 </p>
 
-<img src="./assets/metrics.svg" alt="Five years iOS, App Store apps, wallet work, merged OSS" width="100%" />
+<img src="./assets/metrics.svg" alt="Pinned repos, stars, open source" width="100%" />
 
 <br/>
 
@@ -47,199 +57,7 @@
 
 ## About
 
-I build iOS apps for a living. Close to five years in Swift, UIKit, SwiftUI, and Clean Swift. I ship production App Store builds: payments, wallets, maps, chat, and calling.
-
-Right now I am a Software Engineer (iOS) at [Easypaisa](https://easypaisa.com.pk/). On the side I ship my own App Store products and write backend when the product needs it.
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-
-**Now**
-
-[Easypaisa](https://easypaisa.com.pk/) iOS
-
-Live digital bank and wallet
-
-</td>
-<td width="33%" valign="top">
-
-**Own apps**
-
-[Traject by Derived](https://apps.apple.com/us/app/traject-by-derived/id6769153653)
-
-[Tarbiyah Huda](https://apps.apple.com/us/app/tarbiyah-huda/id6769155683)
-
-</td>
-<td width="33%" valign="top">
-
-**Stack**
-
-Swift, UIKit, SwiftUI
-
-Clean Swift, Node.js, TypeScript
-
-</td>
-</tr>
-</table>
-
-```swift
-struct Hashim {
-    let role = "iOS Engineer"
-    let stack = ["Swift", "UIKit", "SwiftUI"]
-    let architecture = ["Clean Swift", "MVVM", "VIPER"]
-    let now = "Easypaisa"
-    let ownApps = ["Traject", "Tarbiyah Huda"]
-}
-```
-
-<a id="apps"></a>
-
-## Apps
-
-### Personal
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[Traject by Derived](https://apps.apple.com/us/app/traject-by-derived/id6769153653)**
-
-[![App Store](https://img.shields.io/badge/App_Store-0A84FF?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/traject-by-derived/id6769153653)
-
-GPS, trips, maps, navigation, social feed, chat, CallKit audio and video. Backend and admin.
-
-</td>
-<td width="50%" valign="top">
-
-**[Tarbiyah Huda](https://apps.apple.com/us/app/tarbiyah-huda/id6769155683)**
-
-[![App Store](https://img.shields.io/badge/App_Store-0A84FF?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/tarbiyah-huda/id6769155683)
-
-Islamic daily companion. Hadith, salah tracker, dhikr, dua library, Quran juz tracker, Qibla. No ads on worship screens.
-
-</td>
-</tr>
-</table>
-
-### Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[easypaisa](https://apps.apple.com/pk/app/easypaisa-a-digital-bank/id1227725092)**
-
-[![App Store](https://img.shields.io/badge/App_Store-0A84FF?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/pk/app/easypaisa-a-digital-bank/id1227725092)
-
-Pakistan digital bank and wallet. Transfers, bills, load, savings, Raast, biometrics.
-
-**[FriendiPay Oman](https://apps.apple.com/us/app/friendi-pay-oman/id6738409222)**
-
-[![App Store](https://img.shields.io/badge/App_Store-0A84FF?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/friendi-pay-oman/id6738409222)
-
-Digital wallet. Social payments, onboarding, QR payments.
-
-**[KFH Jazeel Banking](https://apps.apple.com/tj/app/kfh-jazeel-banking/id1369601727)**
-
-[![App Store](https://img.shields.io/badge/App_Store-0A84FF?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tj/app/kfh-jazeel-banking/id1369601727)
-
-Retail banking. Clean Swift, live transactions, production release.
-
-**[JS Bank Bahrain](https://apps.apple.com/us/app/js-bahrain/id6741843878)**
-
-[![App Store](https://img.shields.io/badge/App_Store-0A84FF?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/js-bahrain/id6741843878)
-
-Corporate banking. Trade finance, risk tools, compliance flows.
-
-**[KFHB Corporate](https://apps.apple.com/tj/app/kfhb-corporate/id1560148757)**
-
-[![App Store](https://img.shields.io/badge/App_Store-0A84FF?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/tj/app/kfhb-corporate/id1560148757)
-
-Corporate banking. Approvals, trade finance, documents.
-
-</td>
-<td width="50%" valign="top">
-
-**[MySmile App](https://apps.apple.com/ng/app/mysmile-app/id1514500366)**
-
-[![App Store](https://img.shields.io/badge/App_Store-0A84FF?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/ng/app/mysmile-app/id1514500366)
-
-Social app. MVC, REST APIs, App Store release.
-
-**KFH Kuwait Retail**
-
-Retail banking. Swift and Objective C, tests.
-
-**KFH Kuwait Corporate**
-
-Corporate banking. Design handoff, delivery, performance work.
-
-**Boubyan Bank Onboarding SDK**
-
-Onboarding SDK. Biometrics, iOS version support.
-
-**VerifApp SDK**
-
-Phone number verification. Modular SDK, CocoaPods.
-
-</td>
-</tr>
-</table>
-
-<a id="work"></a>
-
-## Experience
-
-| Role | Company | Dates | Location |
-|------|---------|-------|----------|
-| Software Engineer (iOS) | [Easypaisa](https://easypaisa.com.pk/) | 04/2026 to Present | Pakistan |
-| Senior Software Engineer (iOS) | [Spiretech](https://spiretech.co/) | 11/2025 to 04/2026 | Remote |
-| Senior Software Engineer (iOS) | [Aion Digital](http://aiondigital.com/) | 03/2024 to 10/2025 | Bahrain (Remote) |
-| Jr. iOS Developer | [Aion Digital](http://aiondigital.com/) | 05/2022 to 03/2024 | Bahrain (Remote) |
-| iOS Developer Intern | [Mercurial Mind](http://mercurialminds.com/) | 09/2021 to 04/2022 | Islamabad |
-
-<details>
-<summary><b>Software Engineer (iOS)</b> · Easypaisa · 04/2026 to Present</summary>
-
-- Ship iOS features for a live digital bank and wallet used at scale
-- Swift work on payments, wallet flows, and day to day money screens
-- Fix production bugs, cut crashes, and keep TestFlight and App Store releases moving
-
-</details>
-
-<details>
-<summary><b>Senior Software Engineer (iOS)</b> · Spiretech · 11/2025 to 04/2026</summary>
-
-- Owned iOS work for client apps using Swift and clean module boundaries
-- Shipped features end to end from ticket to App Store build and reviewed PRs
-
-</details>
-
-<details>
-<summary><b>Senior Software Engineer (iOS)</b> · Aion Digital · 03/2024 to 10/2025</summary>
-
-- Led iOS work on banking apps with Swift and Clean Swift
-- Tracked hard bugs, sped up slow screens, handled App Store and TestFlight
-- Worked with design and backend on API heavy flows
-
-</details>
-
-<details>
-<summary><b>Jr. iOS Developer</b> · Aion Digital · 05/2022 to 03/2024</summary>
-
-- Built and maintained large banking apps on iOS using Clean Swift
-- Shipped via TestFlight, App Store, and App Center
-
-</details>
-
-<details>
-<summary><b>iOS Developer Intern</b> · Mercurial Mind · 09/2021 to 04/2022</summary>
-
-- Built iOS apps and SDKs in Swift and Objective C
-- Published apps to the App Store and SDKs to CocoaPods
-
-</details>
+I build tools and keep the pinned projects at the top of this page. The cards above stay in sync with GitHub stars, forks, and languages.
 
 ## Skills
 
@@ -328,7 +146,6 @@ English proficient · Urdu native
 [uaar.edu.pk](https://www.uaar.edu.pk/)
 
 <a id="github"></a>
-
 
 <div align="center">
   <img src="./assets/stats.svg" alt="GitHub stats" height="215" />
@@ -691,15 +508,9 @@ English proficient · Urdu native
 
 <img src="https://readmeme.eu.cc/api/skyline.svg?skylineStyle=banner&timezone=Asia/Karachi&label=Islamabad" alt="Islamabad skyline"/>
 
-<img src="https://readmeme.eu.cc/api/skyline.svg?skylineStyle=card&timezone=Asia/Karachi&name=Hashim+Khan&role=iOS+engineer&bio=Swift%2C+UIKit%2C+SwiftUI.+Shipping+App+Store+apps.&skills=Swift%2CUIKit%2CSwiftUI%2CMapKit%2CCallKit&handle=Hashim1999164&avatar=https%3A%2F%2Fgithub.com%2FHashim1999164.png" alt="Skyline profile"/>
-
-<img src="https://readmeme.eu.cc/api/profile.svg?avatar=https%3A%2F%2Fgithub.com%2FHashim1999164.png&name=Hashim+Khan&role=iOS+engineer&bio=Swift%2C+UIKit%2C+SwiftUI.+Shipping+App+Store+apps.&skills=Swift%2CUIKit%2CSwiftUI%2CMapKit%2CCallKit&handle=Hashim1999164&theme=ocean&radius=12" alt="Stylish profile"/>
-
 <img src="https://readmeme.eu.cc/api/quote.svg?theme=ocean&quoteCategory=programming&label=Daily+Wisdom" alt="Stylish quote"/>
 
 <img src="https://readmeme.eu.cc/api/word.svg?theme=paper&label=Vocabulary&showOrigin=1" alt="Word of the day"/>
-
-<img src="https://readmeme.eu.cc/api/streak.svg?theme=crimson&startDate=2021-06-01&unit=days&customLabel=iOS+years&platform=github" alt="iOS streak"/>
 
 <img src="https://readmeme.eu.cc/api/countdown.svg?theme=terminal&eventName=WWDC&targetDate=2027-06-08" alt="WWDC countdown"/>
 
@@ -713,12 +524,6 @@ English proficient · Urdu native
 
 <img src="https://readmeforge.natrajx.in/api/banner?text=Hashim+Khan&subtext=iOS+engineer+Swift+UIKit+SwiftUI&metal=electric&type=wave&height=130&width=900&animation=shimmer&align=center&theme=dark&fontFamily=Orbitron" alt="Forge wave banner"/>
 
-<img src="https://readmeforge.natrajx.in/api/banner?text=App+Store&subtext=Maps+chat+calling+wallet&metal=aurora&type=arch&height=130&width=900&align=center&theme=dark&fontFamily=Rajdhani" alt="Forge aurora banner"/>
-
-<img src="https://readmeforge.natrajx.in/api/banner?text=Easypaisa+iOS&subtext=Live+digital+bank+and+wallet&metal=neon-blue&type=venom&height=120&width=900&animation=scanline&theme=dark&fontFamily=Share+Tech+Mono" alt="Forge venom banner"/>
-
-<img src="https://readmeforge.natrajx.in/api/terminal?title=~/ios&lines=whoami:+Hashim+Khan|stack:+Swift+UIKit+SwiftUI|now:+Easypaisa+iOS|apps:+maps+chat+calling|relocate:+yes&metal=electric&width=700" alt="Forge terminal"/>
-
 <img src="https://readmeforge.natrajx.in/api/skill-tree?skills=Swift:95,UIKit:92,SwiftUI:88,MapKit:84,CallKit:80&title=iOS+Stack&metal=electric&width=430" alt="Forge iOS skill tree"/>
 
 <img src="https://readmeforge.natrajx.in/api/progress-bar?skill=Swift&value=95&metal=electric&style=glow-fill&width=900" alt="Swift progress"/>
@@ -728,14 +533,6 @@ English proficient · Urdu native
 <img src="https://readmeforge.natrajx.in/api/progress-bar?skill=SwiftUI&value=88&metal=aurora&style=glow-fill&width=900" alt="SwiftUI progress"/>
 
 <img src="https://readmeforge.natrajx.in/api/text-anim?text=Hashim+Khan+iOS&effect=glitch-rgb&metal=electric&size=32&width=900&height=65" alt="Glitch text"/>
-
-<img src="https://readmeforge.natrajx.in/api/text-anim?text=Shipping+App+Store+apps&effect=matrix&metal=neon-green&size=28&width=900&height=65" alt="Matrix text"/>
-
-<img src="https://readmeforge.natrajx.in/api/text-anim?text=Maps+Chat+Calling&effect=holographic&metal=electric&size=28&width=900&height=65" alt="Holographic text"/>
-
-<img src="https://readmeforge.natrajx.in/api/card-glass?title=App+Store&value=Live&metal=aurora&glassTheme=dark" alt="Glass App Store"/>
-
-<img src="https://readmeforge.natrajx.in/api/card-neo?title=Relocate&value=Yes&metal=platinum&neoTheme=dark" alt="Neo relocate"/>
 
 <img src="https://readmeforge.natrajx.in/api/logo-container?text=HK&metal=electric&style=hexagon&size=120&glow=true" alt="HK hex logo"/>
 
@@ -812,13 +609,9 @@ English proficient · Urdu native
 <img src="./assets/cool/hud-gps.svg" alt="GPS HUD" height="200"/>
 <img src="./assets/cool/hud-callkit.svg" alt="CallKit HUD" height="200"/>
 <img src="./assets/cool/hud-chat.svg" alt="Chat HUD" height="200"/>
-<img src="./assets/cool/hud-wallet.svg" alt="Wallet HUD" height="200"/>
 <img src="./assets/cool/hud-mapkit.svg" alt="MapKit HUD" height="200"/>
 <img src="./assets/cool/hud-push.svg" alt="Push HUD" height="200"/>
 <img src="./assets/cool/hud-swift.svg" alt="Swift HUD" height="200"/>
-<img src="./assets/cool/hud-store.svg" alt="App Store HUD" height="200"/>
-<img src="./assets/cool/hud-tarbiyah.svg" alt="Tarbiyah HUD" height="200"/>
-<img src="./assets/cool/hud-relocate.svg" alt="Relocate HUD" height="200"/>
 <img src="./assets/cool/hud-clean.svg" alt="Clean Swift HUD" height="200"/>
 <img src="./assets/cool/hud-backend.svg" alt="Backend HUD" height="200"/>
 
@@ -840,8 +633,6 @@ English proficient · Urdu native
 
 <img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=700&size=28&duration=2800&pause=1000&color=64D2FF&center=true&vCenter=true&width=900&lines=Maps.+Chat.+Calling.;GPS+trips+in+production;Clean+Swift+on+iOS" alt="Typing maps chat calling"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=900&color=30D158&center=true&vCenter=true&width=900&lines=Easypaisa+iOS;Open+to+relocate;hashimkhan.dev" alt="Typing Easypaisa"/>
-
 <img src="https://streak-stats.demolab.com/?user=Hashim1999164&theme=react&hide_border=true" alt="Streak demolab"/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hashim1999164&theme=2077" alt="Summary 2077 details"/>
@@ -862,14 +653,11 @@ English proficient · Urdu native
 
 <img src="https://github-widgetbox.vercel.app/api/profile?username=Hashim1999164&data=followers,repositories,stars,commits&theme=nautical" alt="Widgetbox nautical"/>
 
-<img src="https://github-readme-tech-stack.vercel.app/api/cards?title=Live%20Apps&lineCount=1&theme=github_dark&line1=swift,swift,00AFF0;mapkit,mapkit,0A84FF;callkit,callkit,30D158;" alt="Tech stack live apps"/>
-
 </div>
 
 <div align="center">
 
 <a href="https://github.com/Hashim1999164">
-<img src="https://readme-typing-svg.demolab.com/?lines=Hi%20there,%20I'm%20Hashim!;iOS%20engineer.%20Swift,%20UIKit,%20SwiftUI;Currently%20at%20Easypaisa;Open%20to%20relocate&font=Fira%20Code&center=true&width=700&height=45&color=ff79c6&vCenter=true&pause=1000&size=22" alt="Typing Hashim omni"/>
 </a>
 
 <img src="./assets/ahtisham-style/line.gif" height="20" width="100%" alt="line"/>
@@ -987,7 +775,6 @@ English proficient · Urdu native
 
 </div>
 
-
 <div align="center">
 
 <img src="./assets/blocks/lane-defense.svg" alt="Lane defense" width="100%"/>
@@ -1096,17 +883,11 @@ English proficient · Urdu native
 
 <img src="https://zenquotes.io/api/image" alt="Zen quote image"/>
 
-<img src="https://readmeforge.natrajx.in/api/text-anim?text=App+Store+live&effect=fire&metal=neon-orange&size=28&width=900&height=65" alt="Forge fire"/>
-
 <img src="https://readmeforge.natrajx.in/api/text-anim?text=Clean+Swift&effect=scramble&metal=cyber-teal&size=28&width=900&height=65" alt="Forge scramble"/>
 
 <img src="https://readmeforge.natrajx.in/api/text-anim?text=Hashim+Khan&effect=typewriter&metal=chrome&size=32&width=900&height=65" alt="Forge typewriter"/>
 
-<img src="https://readmeforge.natrajx.in/api/text-anim?text=Maps+Chat+Calling&effect=wave&metal=aurora&size=28&width=900&height=65" alt="Forge wave"/>
-
 <img src="https://readmeforge.natrajx.in/api/banner?text=Hashim+Khan&subtext=iOS+engineer&metal=gold&type=wave&height=120&width=900&animation=shimmer&theme=dark" alt="Forge gold"/>
-
-<img src="https://readmeforge.natrajx.in/api/banner?text=App+Store&metal=cyber-yellow&type=chevron&height=110&width=900&theme=dark" alt="Forge chevron"/>
 
 <img src="https://readmeforge.natrajx.in/api/skill-tree?skills=MapKit:84,CallKit:80,CoreLocation:82,Push:78,Node.js:75&title=Apple+and+backend&metal=aurora&width=430" alt="Forge apple skill tree"/>
 
@@ -1142,13 +923,7 @@ English proficient · Urdu native
 
 <img src="./assets/orig2/dynamic-island.svg" alt="Dynamic Island"/>
 
-<img src="./assets/orig2/lock-screen.svg" alt="iOS lock screen"/>
-
 <img src="./assets/orig2/control-center.svg" alt="Control Center"/>
-
-<img src="./assets/orig2/app-store-card.svg" alt="App Store card"/>
-
-<img src="./assets/orig2/easypaisa-tile.svg" alt="Easypaisa tile"/>
 
 <img src="./assets/orig2/maps-compass.svg" alt="Maps compass"/>
 
@@ -1164,10 +939,6 @@ English proficient · Urdu native
 
 <img src="./assets/orig2/push-burst.svg" alt="Push burst"/>
 
-<img src="./assets/orig2/wallet-chip.svg" alt="Wallet chip"/>
-
-<img src="./assets/orig2/relocate-globe.svg" alt="Relocate globe"/>
-
 <img src="./assets/orig2/xcode-build.svg" alt="Xcode build"/>
 
 <img src="./assets/orig2/battery-hud.svg" alt="Battery HUD"/>
@@ -1181,8 +952,6 @@ English proficient · Urdu native
 <img src="./assets/orig2/stand-by.svg" alt="StandBy"/>
 
 <img src="./assets/orig2/always-on.svg" alt="Always On Display"/>
-
-<img src="./assets/orig2/tarbiyah-tile.svg" alt="Tarbiyah tile"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hashim1999164&theme=xcode&hide_border=true&area=true" alt="Activity xcode" width="100%"/>
 
@@ -1265,8 +1034,6 @@ English proficient · Urdu native
 <img src="https://github-stats-extended.vercel.app/api/pin/?username=Hashim1999164&repo=practicePersonal&theme=radical&hide_border=true" alt="Stats Extended practicePersonal"/>
 
 <img src="https://github-stats-extended.vercel.app/api/pin/?username=Hashim1999164&repo=lockdownios&theme=tokyonight&hide_border=true" alt="Stats Extended lockdownios"/>
-
-<img src="https://github-stats-extended.vercel.app/api/gist?id=d0cea8fb08634d8005b143017c0a3388&theme=radical" alt="Gist pin Tarbiyah privacy"/>
 
 <img src="https://github-readme-stats.shion.dev/api?username=Hashim1999164&show_icons=true&theme=dark&hide_border=true" alt="Shion stats"/>
 
@@ -1410,8 +1177,6 @@ English proficient · Urdu native
 
 <img src="https://profilekit.vercel.app/api/hero?name=Hashim+Khan&subtitle=Swift+UIKit+SwiftUI&bg=particles&color=0A84FF" alt="ProfileKit hero particles" width="100%"/>
 
-<img src="https://profilekit.vercel.app/api/hero?name=Hashim+Khan&subtitle=App+Store&bg=grid&color=0A84FF" alt="ProfileKit hero grid" width="100%"/>
-
 <img src="https://profilekit.vercel.app/api/stats?username=Hashim1999164&theme=tokyo_night" alt="ProfileKit stats"/>
 
 <img src="https://profilekit.vercel.app/api/stats?username=Hashim1999164&layout=compact&theme=tokyo_night" alt="ProfileKit stats compact"/>
@@ -1432,19 +1197,9 @@ English proficient · Urdu native
 
 <img src="https://profilekit.vercel.app/api/tags?tags=Swift:0A84FF,UIKit:2396F3,SwiftUI:5E5CE6,MapKit:30D158,CallKit:FF375F" alt="ProfileKit tags"/>
 
-<img src="https://profilekit.vercel.app/api/now?coding=Easypaisa+iOS&building=App+Store+apps&learning=SwiftUI&theme=tokyo_night" alt="ProfileKit now"/>
-
-<img src="https://profilekit.vercel.app/api/timeline?items=Now;Easypaisa+iOS;Live+digital+bank+and+wallet|Prior;Spiretech;iOS+for+client+apps|Own;App+Store;Maps+chat+calling&theme=tokyo_night" alt="ProfileKit timeline"/>
-
-<img src="https://profilekit.vercel.app/api/toc?items=About;about|Apps;apps|Experience;experience|Skills;skills&theme=tokyo_night" alt="ProfileKit toc"/>
-
-<img src="https://profilekit.vercel.app/api/section?title=iOS+work&subtitle=Swift+UIKit+SwiftUI&align=center&icon=%E2%97%8F&color=0A84FF" alt="ProfileKit section"/>
-
 <img src="https://profilekit.vercel.app/api/social?github=Hashim1999164&linkedin=hashim-khan-953180175&email=sardarhashim30@gmail.com&website=https://hashimkhan.dev&theme=tokyo_night" alt="ProfileKit social"/>
 
 <img src="https://profilekit.vercel.app/api/typing?lines=Hashim+Khan,iOS+engineer,Swift+UIKit+SwiftUI&color=0A84FF&frame=true&theme=tokyo_night" alt="ProfileKit typing"/>
-
-<img src="https://profilekit.vercel.app/api/terminal?commands=whoami,Hashim+Khan,stack,Swift+UIKit+SwiftUI,now,Easypaisa+iOS&window_title=~/ios&theme=tokyo_night" alt="ProfileKit terminal"/>
 
 <img src="https://profilekit.vercel.app/api/neon?text=iOS&color=0A84FF" alt="ProfileKit neon"/>
 
@@ -1461,8 +1216,6 @@ English proficient · Urdu native
 <img src="https://profilekit.vercel.app/api/constellation?text=Hashim+Khan&color=0A84FF" alt="ProfileKit constellation" width="100%"/>
 
 <img src="https://profilekit.vercel.app/api/radar?text=Ship&color=0A84FF" alt="ProfileKit radar"/>
-
-<img src="https://profilekit.vercel.app/api/wave?text=App+Store&color=0A84FF" alt="ProfileKit wave" width="100%"/>
 
 <img src="https://profilekit.vercel.app/api/divider?style=wave&color=0A84FF&width=900" alt="ProfileKit divider wave"/>
 
