@@ -1,13 +1,7 @@
 name: Update round 5 invaders
 
 on:
-  schedule:
-    - cron: "50 5 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/round5-widgets.yml"
 
 permissions:
   contents: write

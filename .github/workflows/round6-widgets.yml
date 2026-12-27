@@ -1,13 +1,7 @@
 name: Update round 6 widgets
 
 on:
-  schedule:
-    - cron: "10 6 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/round6-widgets.yml"
 
 permissions:
   contents: write

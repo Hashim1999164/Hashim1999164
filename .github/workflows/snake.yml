@@ -1,13 +1,7 @@
 name: Generate contribution snake and arcade games
 
 on:
-  schedule:
-    - cron: "0 4 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/snake.yml"
 
 permissions:
   contents: write
