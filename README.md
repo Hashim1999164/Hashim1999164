@@ -691,7 +691,7 @@ English proficient · Urdu native
 <img src="https://github-readme-stats-ten-olive-80.vercel.app/api/top-langs/?username=Hashim1999164&theme=omni&include_all_commits=true&count_private=true&hide_border=true&layout=donut&custom_title=Most%20used%20languages&text_color=e8df7a" alt="Donut langs olive" loading="lazy" />
 <img src="https://github-readme-stats-ten-olive-80.vercel.app/api?username=Hashim1999164&show_icons=true&line_height=30&rank_icon=github&theme=omni&hide_border=true&text_color=e8df7a" alt="Stats olive omni" loading="lazy" />
 
-<img src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Hashim1999164&theme=omni&hide_border=true&show_icons=true&text_color=e8df7a" alt="DenverCoder1 stats" loading="lazy" />
+<img src="https://github-readme-stats-ten-gilt.vercel.app/api?username=Hashim1999164&theme=omni&hide_border=true&show_icons=true&text_color=e8df7a" alt="DenverCoder1 stats" loading="lazy" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hashim1999164&theme=omni" width="33%" alt="Omni repos per language" loading="lazy" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hashim1999164&theme=omni" width="33%" alt="Omni most commit language" loading="lazy" />
@@ -719,14 +719,14 @@ English proficient · Urdu native
 
 <div align="center">
 
-<a href="https://github.com/Hashim1999164/Hashim1999164"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hashim1999164&repo=Hashim1999164&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="Hashim1999164 pin" loading="lazy" /></a>
-<a href="https://github.com/Hashim1999164/practicePersonal"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hashim1999164&repo=practicePersonal&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="practicePersonal pin" loading="lazy" /></a>
-<a href="https://github.com/Hashim1999164/lockdownios"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hashim1999164&repo=lockdownios&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="lockdownios pin" loading="lazy" /></a>
-<a href="https://github.com/Hashim1999164/meal"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hashim1999164&repo=meal&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="meal pin" loading="lazy" /></a>
-<a href="https://github.com/Hashim1999164/instacharge"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hashim1999164&repo=instacharge&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="instacharge pin" loading="lazy" /></a>
-<a href="https://github.com/Hashim1999164/innercue"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hashim1999164&repo=innercue&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="innercue pin" loading="lazy" /></a>
-<a href="https://github.com/Hashim1999164/PlayConsoleDarkMode"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hashim1999164&repo=PlayConsoleDarkMode&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="PlayConsoleDarkMode pin" loading="lazy" /></a>
-<a href="https://github.com/Hashim1999164/typerdiem"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hashim1999164&repo=typerdiem&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="typerdiem pin" loading="lazy" /></a>
+<a href="https://github.com/Hashim1999164/Hashim1999164"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=Hashim1999164&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="Hashim1999164 pin" loading="lazy" /></a>
+<a href="https://github.com/Hashim1999164/practicePersonal"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=practicePersonal&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="practicePersonal pin" loading="lazy" /></a>
+<a href="https://github.com/Hashim1999164/lockdownios"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=lockdownios&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="lockdownios pin" loading="lazy" /></a>
+<a href="https://github.com/Hashim1999164/meal"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=meal&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="meal pin" loading="lazy" /></a>
+<a href="https://github.com/Hashim1999164/instacharge"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=instacharge&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="instacharge pin" loading="lazy" /></a>
+<a href="https://github.com/Hashim1999164/innercue"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=innercue&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="innercue pin" loading="lazy" /></a>
+<a href="https://github.com/Hashim1999164/PlayConsoleDarkMode"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=PlayConsoleDarkMode&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="PlayConsoleDarkMode pin" loading="lazy" /></a>
+<a href="https://github.com/Hashim1999164/typerdiem"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=typerdiem&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="typerdiem pin" loading="lazy" /></a>
 
 <p>
 <a href="https://github.com/Hashim1999164?tab=repositories"><img alt="All repositories" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-1F222E?style=for-the-badge&logoColor=e8df7a&logo=repo" loading="lazy" /></a>
