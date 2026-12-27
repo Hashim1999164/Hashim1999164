@@ -1,11 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="CarPlay Ultra">
-  <rect width="840" height="240" rx="28" fill="#070b14"/>
-  <rect x="1" y="1" width="838" height="238" rx="27" fill="none" stroke="#1c2436"/>
-  <text x="36" y="48" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700" fill="#f5f8ff">CarPlay Ultra</text>
-  <text x="36" y="74" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13" fill="#8ea0b8">Cluster plus center stack.</text>
-  <rect x="540" y="100" width="130" height="80" rx="12" fill="#101826" stroke="#1c2436"/>
-  <rect x="690" y="90" width="130" height="100" rx="12" fill="#152033" stroke="#0a84ff"/>
-  <text x="605" y="146" text-anchor="middle" fill="#8ea0b8" font-size="12">Cluster</text>
-  <text x="755" y="146" text-anchor="middle" fill="#f5f8ff" font-size="12">Maps</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" aria-label="CarPlay Ultra" role="img" viewBox="0 0 840 240"><rect width="840" height="240" fill="#070b14" rx="28"/><rect width="838" height="238" x="1" y="1" fill="none" stroke="#1c2436" rx="27"/><text x="36" y="48" fill="#f5f8ff" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700">CarPlay Ultra</text><text x="36" y="74" fill="#8ea0b8" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13">Cluster plus center stack.</text><rect width="130" height="80" x="540" y="100" fill="#101826" stroke="#1c2436" rx="12"/><rect width="130" height="100" x="690" y="90" fill="#152033" stroke="#0a84ff" rx="12"/><text x="605" y="146" fill="#8ea0b8" font-size="12" text-anchor="middle">Cluster</text><text x="755" y="146" fill="#f5f8ff" font-size="12" text-anchor="middle">Maps</text></svg>

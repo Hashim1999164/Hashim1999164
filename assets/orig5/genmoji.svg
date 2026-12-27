@@ -1,13 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="Genmoji">
-  <rect width="840" height="240" rx="28" fill="#070b14"/>
-  <rect x="1" y="1" width="838" height="238" rx="27" fill="none" stroke="#1c2436"/>
-  <text x="36" y="48" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700" fill="#f5f8ff">Genmoji</text>
-  <text x="36" y="74" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13" fill="#8ea0b8">Custom emoji from a prompt.</text>
-  <circle cx="620" cy="140" r="32" fill="#ffd60a"/>
-  <circle cx="700" cy="140" r="32" fill="#ff375f"/>
-  <circle cx="780" cy="140" r="32" fill="#0a84ff"/>
-  <text x="620" y="148" text-anchor="middle" font-size="22">:)</text>
-  <text x="700" y="148" text-anchor="middle" font-size="22" fill="#fff">*</text>
-  <text x="780" y="148" text-anchor="middle" font-size="22" fill="#fff">+</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" aria-label="Genmoji" role="img" viewBox="0 0 840 240"><rect width="840" height="240" fill="#070b14" rx="28"/><rect width="838" height="238" x="1" y="1" fill="none" stroke="#1c2436" rx="27"/><text x="36" y="48" fill="#f5f8ff" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700">Genmoji</text><text x="36" y="74" fill="#8ea0b8" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13">Custom emoji from a prompt.</text><circle cx="620" cy="140" r="32" fill="#ffd60a"/><circle cx="700" cy="140" r="32" fill="#ff375f"/><circle cx="780" cy="140" r="32" fill="#0a84ff"/><text x="620" y="148" font-size="22" text-anchor="middle">:)</text><text x="700" y="148" fill="#fff" font-size="22" text-anchor="middle">*</text><text x="780" y="148" fill="#fff" font-size="22" text-anchor="middle">+</text></svg>

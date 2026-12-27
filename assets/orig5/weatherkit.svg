@@ -1,10 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="WeatherKit">
-  <rect width="840" height="240" rx="28" fill="#070b14"/>
-  <rect x="1" y="1" width="838" height="238" rx="27" fill="none" stroke="#1c2436"/>
-  <text x="36" y="48" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700" fill="#f5f8ff">WeatherKit</text>
-  <text x="36" y="74" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13" fill="#8ea0b8">Forecast tiles. Islamabad.</text>
-  <circle cx="640" cy="120" r="22" fill="#ffd60a"/>
-  <path d="M700 130 h80 a18 18 0 0 0 0 -36 h-10 a22 22 0 0 0 -42 8" fill="#8ea0b8"/>
-  <text x="680" y="180" text-anchor="middle" fill="#f5f8ff" font-size="20" font-family="SF Pro Display, Arial">32</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" aria-label="WeatherKit" role="img" viewBox="0 0 840 240"><rect width="840" height="240" fill="#070b14" rx="28"/><rect width="838" height="238" x="1" y="1" fill="none" stroke="#1c2436" rx="27"/><text x="36" y="48" fill="#f5f8ff" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700">WeatherKit</text><text x="36" y="74" fill="#8ea0b8" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13">Forecast tiles. Islamabad.</text><circle cx="640" cy="120" r="22" fill="#ffd60a"/><path fill="#8ea0b8" d="M700 130h80a18 18 0 0 0 0-36h-10a22 22 0 0 0-42 8"/><text x="680" y="180" fill="#f5f8ff" font-family="SF Pro Display, Arial" font-size="20" text-anchor="middle">32</text></svg>

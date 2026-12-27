@@ -1,10 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="Always On Watch">
-  <rect width="840" height="240" rx="28" fill="#070b14"/>
-  <rect x="1" y="1" width="838" height="238" rx="27" fill="none" stroke="#1c2436"/>
-  <text x="36" y="48" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700" fill="#f5f8ff">Always On</text>
-  <text x="36" y="74" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13" fill="#8ea0b8">Dim face. Raise to wake.</text>
-  <rect x="630" y="70" width="100" height="130" rx="28" fill="#0b0f18" stroke="#1c2436" stroke-width="6"/>
-  <text x="680" y="140" text-anchor="middle" fill="#0a84ff" font-size="22" opacity="0.55">9:41</text>
-  <circle cx="680" cy="168" r="10" fill="none" stroke="#ff375f" stroke-width="3"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" aria-label="Always On Watch" role="img" viewBox="0 0 840 240"><rect width="840" height="240" fill="#070b14" rx="28"/><rect width="838" height="238" x="1" y="1" fill="none" stroke="#1c2436" rx="27"/><text x="36" y="48" fill="#f5f8ff" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700">Always On</text><text x="36" y="74" fill="#8ea0b8" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13">Dim face. Raise to wake.</text><rect width="100" height="130" x="630" y="70" fill="#0b0f18" stroke="#1c2436" stroke-width="6" rx="28"/><text x="680" y="140" fill="#0a84ff" font-size="22" opacity=".55" text-anchor="middle">9:41</text><circle cx="680" cy="168" r="10" fill="none" stroke="#ff375f" stroke-width="3"/></svg>

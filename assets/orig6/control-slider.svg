@@ -1,14 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="Control Center sliders">
-  <rect width="840" height="240" rx="28" fill="#070b14"/>
-  <rect x="1" y="1" width="838" height="238" rx="27" fill="none" stroke="#1c2436"/>
-  <text x="36" y="48" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700" fill="#f5f8ff">Control Center</text>
-  <text x="36" y="74" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13" fill="#8ea0b8">Brightness and volume.</text>
-  <rect x="600" y="80" width="44" height="130" rx="14" fill="#152033"/>
-  <rect x="600" y="140" width="44" height="70" rx="14" fill="#0a84ff"/>
-  <rect x="680" y="80" width="44" height="130" rx="14" fill="#152033"/>
-  <rect x="680" y="110" width="44" height="100" rx="14" fill="#5e5ce6">
-    <animate attributeName="y" values="120;100;120" dur="2s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="760" y="80" width="44" height="130" rx="14" fill="#1a2740"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" aria-label="Control Center sliders" role="img" viewBox="0 0 840 240"><rect width="840" height="240" fill="#070b14" rx="28"/><rect width="838" height="238" x="1" y="1" fill="none" stroke="#1c2436" rx="27"/><text x="36" y="48" fill="#f5f8ff" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700">Control Center</text><text x="36" y="74" fill="#8ea0b8" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13">Brightness and volume.</text><rect width="44" height="130" x="600" y="80" fill="#152033" rx="14"/><rect width="44" height="70" x="600" y="140" fill="#0a84ff" rx="14"/><rect width="44" height="130" x="680" y="80" fill="#152033" rx="14"/><rect width="44" height="100" x="680" y="110" fill="#5e5ce6" rx="14"><animate attributeName="y" dur="2s" repeatCount="indefinite" values="120;100;120"/></rect><rect width="44" height="130" x="760" y="80" fill="#1a2740" rx="14"/></svg>

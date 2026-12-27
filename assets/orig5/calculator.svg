@@ -1,13 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="Calculator">
-  <rect width="840" height="240" rx="28" fill="#070b14"/>
-  <rect x="1" y="1" width="838" height="238" rx="27" fill="none" stroke="#1c2436"/>
-  <text x="36" y="48" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700" fill="#f5f8ff">Calculator</text>
-  <text x="36" y="74" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13" fill="#8ea0b8">Large keys. Scientific flip.</text>
-  <rect x="600" y="70" width="160" height="150" rx="16" fill="#101826"/>
-  <text x="744" y="100" text-anchor="end" fill="#f5f8ff" font-size="22" font-family="SF Pro Display, Arial">42</text>
-  <g fill="#2c2c2e">
-    <rect x="616" y="114" width="36" height="28" rx="8"/><rect x="660" y="114" width="36" height="28" rx="8"/><rect x="704" y="114" width="36" height="28" rx="8" fill="#0a84ff"/>
-    <rect x="616" y="150" width="36" height="28" rx="8"/><rect x="660" y="150" width="36" height="28" rx="8"/><rect x="704" y="150" width="36" height="28" rx="8" fill="#0a84ff"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" aria-label="Calculator" role="img" viewBox="0 0 840 240"><rect width="840" height="240" fill="#070b14" rx="28"/><rect width="838" height="238" x="1" y="1" fill="none" stroke="#1c2436" rx="27"/><text x="36" y="48" fill="#f5f8ff" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700">Calculator</text><text x="36" y="74" fill="#8ea0b8" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13">Large keys. Scientific flip.</text><rect width="160" height="150" x="600" y="70" fill="#101826" rx="16"/><text x="744" y="100" fill="#f5f8ff" font-family="SF Pro Display, Arial" font-size="22" text-anchor="end">42</text><g fill="#2c2c2e"><rect width="36" height="28" x="616" y="114" rx="8"/><rect width="36" height="28" x="660" y="114" rx="8"/><rect width="36" height="28" x="704" y="114" fill="#0a84ff" rx="8"/><rect width="36" height="28" x="616" y="150" rx="8"/><rect width="36" height="28" x="660" y="150" rx="8"/><rect width="36" height="28" x="704" y="150" fill="#0a84ff" rx="8"/></g></svg>

@@ -1,14 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="Dynamic Island music">
-  <rect width="840" height="240" rx="28" fill="#070b14"/>
-  <rect x="1" y="1" width="838" height="238" rx="27" fill="none" stroke="#1c2436"/>
-  <text x="36" y="48" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700" fill="#f5f8ff">Dynamic Island</text>
-  <text x="36" y="74" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13" fill="#8ea0b8">Now playing. Compact pill.</text>
-  <rect x="560" y="100" width="240" height="44" rx="22" fill="#000">
-    <animate attributeName="width" values="240;280;240" dur="3s" repeatCount="indefinite"/>
-    <animate attributeName="x" values="560;540;560" dur="3s" repeatCount="indefinite"/>
-  </rect>
-  <circle cx="590" cy="122" r="10" fill="#0a84ff"/>
-  <rect x="640" y="116" width="90" height="6" rx="3" fill="#f5f8ff" opacity="0.7"/>
-  <rect x="640" y="128" width="60" height="4" rx="2" fill="#8ea0b8"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" aria-label="Dynamic Island music" role="img" viewBox="0 0 840 240"><rect width="840" height="240" fill="#070b14" rx="28"/><rect width="838" height="238" x="1" y="1" fill="none" stroke="#1c2436" rx="27"/><text x="36" y="48" fill="#f5f8ff" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700">Dynamic Island</text><text x="36" y="74" fill="#8ea0b8" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13">Now playing. Compact pill.</text><rect width="240" height="44" x="560" y="100" fill="#000" rx="22"><animate attributeName="width" dur="3s" repeatCount="indefinite" values="240;280;240"/><animate attributeName="x" dur="3s" repeatCount="indefinite" values="560;540;560"/></rect><circle cx="590" cy="122" r="10" fill="#0a84ff"/><rect width="90" height="6" x="640" y="116" fill="#f5f8ff" opacity=".7" rx="3"/><rect width="60" height="4" x="640" y="128" fill="#8ea0b8" rx="2"/></svg>

@@ -1,14 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="SF Symbols">
-  <rect width="840" height="240" rx="28" fill="#070b14"/>
-  <rect x="1" y="1" width="838" height="238" rx="27" fill="none" stroke="#1c2436"/>
-  <text x="36" y="48" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700" fill="#f5f8ff">SF Symbols</text>
-  <text x="36" y="74" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13" fill="#8ea0b8">Variable color. Symbol effects.</text>
-  <g transform="translate(620,90)" fill="#0a84ff">
-    <path d="M40 20 L60 80 L20 80 Z">
-      <animateTransform attributeName="transform" type="rotate" from="0 40 50" to="360 40 50" dur="6s" repeatCount="indefinite"/>
-    </path>
-    <circle cx="110" cy="50" r="22" fill="none" stroke="#f5f8ff" stroke-width="4"/>
-    <rect x="150" y="30" width="40" height="40" rx="8" fill="#5e5ce6"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" aria-label="SF Symbols" role="img" viewBox="0 0 840 240"><rect width="840" height="240" fill="#070b14" rx="28"/><rect width="838" height="238" x="1" y="1" fill="none" stroke="#1c2436" rx="27"/><text x="36" y="48" fill="#f5f8ff" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700">SF Symbols</text><text x="36" y="74" fill="#8ea0b8" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13">Variable color. Symbol effects.</text><g fill="#0a84ff" transform="translate(620 90)"><path d="m40 20 20 60H20Z"><animateTransform attributeName="transform" dur="6s" from="0 40 50" repeatCount="indefinite" to="360 40 50" type="rotate"/></path><circle cx="110" cy="50" r="22" fill="none" stroke="#f5f8ff" stroke-width="4"/><rect width="40" height="40" x="150" y="30" fill="#5e5ce6" rx="8"/></g></svg>

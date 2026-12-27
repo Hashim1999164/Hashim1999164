@@ -1,11 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="Live Activity maps">
-  <rect width="840" height="240" rx="28" fill="#070b14"/>
-  <rect x="1" y="1" width="838" height="238" rx="27" fill="none" stroke="#1c2436"/>
-  <text x="36" y="48" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700" fill="#f5f8ff">Live Activity</text>
-  <text x="36" y="74" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13" fill="#8ea0b8">Turn by turn on the lock.</text>
-  <rect x="560" y="96" width="240" height="100" rx="20" fill="#101826"/>
-  <path d="M580 160 L640 120 L700 150 L760 110" fill="none" stroke="#0a84ff" stroke-width="4"/>
-  <polygon points="760,110 750,120 770,120" fill="#30d158"/>
-  <text x="680" y="184" text-anchor="middle" fill="#8ea0b8" font-size="12">400m then left</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" aria-label="Live Activity maps" role="img" viewBox="0 0 840 240"><rect width="840" height="240" fill="#070b14" rx="28"/><rect width="838" height="238" x="1" y="1" fill="none" stroke="#1c2436" rx="27"/><text x="36" y="48" fill="#f5f8ff" font-family="SF Pro Display, Helvetica Neue, Arial" font-size="22" font-weight="700">Live Activity</text><text x="36" y="74" fill="#8ea0b8" font-family="SF Pro Text, Helvetica Neue, Arial" font-size="13">Turn by turn on the lock.</text><rect width="240" height="100" x="560" y="96" fill="#101826" rx="20"/><path fill="none" stroke="#0a84ff" stroke-width="4" d="m580 160 60-40 60 30 60-40"/><polygon fill="#30d158" points="760,110 750,120 770,120"/><text x="680" y="184" fill="#8ea0b8" font-size="12" text-anchor="middle">400m then left</text></svg>
