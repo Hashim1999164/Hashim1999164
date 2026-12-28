@@ -16,9 +16,9 @@
     ]
   },
   {
-    "name": "RufusAdvanced",
-    "description": "Rufus Advanced for macOS. Create bootable USB drives for Windows, macOS, and Linux, and download official OS installers from Apple, Microsoft, and Linux projects.",
-    "url": "https://github.com/Hashim1999164/RufusAdvanced",
+    "name": "rufusForMac",
+    "description": "Simple Rufus for Mac. Built-in NTFS, downloads macOS, Windows, and Linux, and flashes all three with real Rufus options.",
+    "url": "https://github.com/Hashim1999164/rufusForMac",
     "stars": 5,
     "forks": 0,
     "watchers": 0,

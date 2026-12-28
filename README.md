@@ -6,7 +6,7 @@
 <img src="./assets/pins/scoreboard.svg" width="100%" alt="Pinned repo star board"/>
 
   <a href="https://github.com/Hashim1999164/doorbell-js"><img src="./assets/pins/card-doorbell-js.svg" width="48%" alt="doorbell-js pinned card, 3 stars"/></a>
-  <a href="https://github.com/Hashim1999164/RufusAdvanced"><img src="./assets/pins/card-rufusadvanced.svg" width="48%" alt="RufusAdvanced pinned card, 5 stars"/></a>
+  <a href="https://github.com/Hashim1999164/rufusForMac"><img src="./assets/pins/card-rufusformac.svg" width="48%" alt="rufusForMac pinned card, 5 stars"/></a>
 
 </div>
 <!-- PIN_WIDGETS_END -->
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-[<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=FFB703&center=true&vCenter=true&width=900&lines=Hashim+Khan;Pinned+builds+up+top;RufusAdvanced+and+doorbell-js;Open+source+on+GitHub" alt="Typing SVG" />](https://github.com/Hashim1999164)
+[<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=FFB703&center=true&vCenter=true&width=900&lines=Hashim+Khan;Pinned+builds+up+top;rufusForMac+and+doorbell-js;Open+source+on+GitHub" alt="Typing SVG" />](https://github.com/Hashim1999164)
 
 <p>
   <a href="https://www.linkedin.com/in/hashim-khan-953180175/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" loading="lazy" /></a>

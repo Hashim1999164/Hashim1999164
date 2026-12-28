@@ -133,7 +133,7 @@ t.clone_frame(3)
 skills = [
     ("\x1b[94miOS:\x1b[0m         ", "Swift, UIKit, SwiftUI"),
     ("\x1b[94mApple:\x1b[0m       ", "MapKit, CallKit, Core Location"),
-    ("\x1b[94mPins:\x1b[0m        ", "RufusAdvanced, doorbell-js"),
+    ("\x1b[94mPins:\x1b[0m        ", "rufusForMac, doorbell-js"),
     ("\x1b[94mFocus:\x1b[0m       ", "Open source tools"),
     ("\x1b[94mBackend:\x1b[0m     ", "Node.js, TypeScript"),
     ("\x1b[94mTools:\x1b[0m       ", "Xcode, Git, GitHub Actions"),

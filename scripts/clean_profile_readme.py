@@ -26,7 +26,7 @@ DROP_LINE = re.compile(
 def replace_intro(text: str) -> str:
     text = re.sub(
         r"\[!\[Typing SVG\]\(https://readme-typing-svg\.demolab\.com\?[^)]+\)\]\(https://hashimkhan\.dev\)",
-        "[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=FFB703&center=true&vCenter=true&width=900&lines=Hashim+Khan;Pinned+builds+up+top;RufusAdvanced+and+doorbell-js;Open+source+on+GitHub)](https://github.com/Hashim1999164)",
+        "[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=FFB703&center=true&vCenter=true&width=900&lines=Hashim+Khan;Pinned+builds+up+top;rufusForMac+and+doorbell-js;Open+source+on+GitHub)](https://github.com/Hashim1999164)",
         text,
         count=1,
     )
