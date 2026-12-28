@@ -1,1 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="390" aria-label="doorbell-js pinned card" role="img" viewBox="0 0 560 390"><defs><linearGradient id="cardbg" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#2a140c"/><stop offset="100%" stop-color="#1a0d08"/></linearGradient><linearGradient id="sweep" x1="0" x2="1" y1="0" y2="0"><stop offset="0%" stop-color="#ffb703" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity=".28"/><stop offset="100%" stop-color="#ffb703" stop-opacity="0"/></linearGradient><clipPath id="clip"><rect width="540" height="360" x="10" y="8" rx="30"/></clipPath></defs><rect width="540" height="360" x="10" y="22" fill="#120804" rx="30"/><g><animateTransform attributeName="transform" dur="3.40s" repeatCount="indefinite" type="translate" values="0 0; 0 -6; 0 0"/><rect width="540" height="360" x="10" y="8" fill="url(#cardbg)" stroke="#ffb703" stroke-width="3" rx="30"/><g clip-path="url(#clip)"><rect width="90" height="360" x="-80" y="8" fill="url(#sweep)"><animate attributeName="x" begin="0.00s" dur="3.8s" repeatCount="indefinite" values="-90;560"/></rect></g><g opacity="0"><circle cx="48" cy="36" r="2.2" fill="#ffb703"/><animate attributeName="opacity" begin="0.0s" dur="2.8s" repeatCount="indefinite" values="0;0.95;0"/><animateTransform attributeName="transform" begin="0.0s" dur="3.4s" repeatCount="indefinite" type="translate" values="0 8; 0 -10; 0 8"/></g><g opacity="0"><circle cx="530" cy="42" r="3.2" fill="#ffb703"/><animate attributeName="opacity" begin="0.4s" dur="2.8s" repeatCount="indefinite" values="0;0.95;0"/><animateTransform attributeName="transform" begin="0.4s" dur="3.4s" repeatCount="indefinite" type="translate" values="0 8; 0 -10; 0 8"/></g><g opacity="0"><circle cx="86" cy="250" r="4.2" fill="#ffb703"/><animate attributeName="opacity" begin="0.8s" dur="2.8s" repeatCount="indefinite" values="0;0.95;0"/><animateTransform attributeName="transform" begin="0.8s" dur="3.4s" repeatCount="indefinite" type="translate" values="0 8; 0 -10; 0 8"/></g><g opacity="0"><circle cx="500" cy="268" r="2.2" fill="#ffb703"/><animate attributeName="opacity" begin="1.2s" dur="2.8s" repeatCount="indefinite" values="0;0.95;0"/><animateTransform attributeName="transform" begin="1.2s" dur="3.4s" repeatCount="indefinite" type="translate" values="0 8; 0 -10; 0 8"/></g><g opacity="0"><circle cx="300" cy="28" r="3.2" fill="#ffb703"/><animate attributeName="opacity" begin="1.6s" dur="2.8s" repeatCount="indefinite" values="0;0.95;0"/><animateTransform attributeName="transform" begin="1.6s" dur="3.4s" repeatCount="indefinite" type="translate" values="0 8; 0 -10; 0 8"/></g><g opacity="0"><circle cx="410" cy="300" r="4.2" fill="#ffb703"/><animate attributeName="opacity" begin="0.2s" dur="2.8s" repeatCount="indefinite" values="0;0.95;0"/><animateTransform attributeName="transform" begin="0.2s" dur="3.4s" repeatCount="indefinite" type="translate" values="0 8; 0 -10; 0 8"/></g><g font-family="Trebuchet MS, Avenir Next, Segoe UI, sans-serif"><rect width="92" height="28" x="36" y="32" fill="#ffb703" rx="14"/><text x="82" y="51" fill="#1a0d08" font-size="12" font-weight="800" letter-spacing="1.4" text-anchor="middle">PIN 01</text><g transform="translate(430 28)"><rect width="94" height="52" x="0" y="10" fill="#120804" rx="16"/><rect width="94" height="52" x="0" y="4" fill="#ffb703" rx="16"/><path fill="#1a0d08" d="m22 21 2.22 5.94 6.34.28-4.97 3.95 1.7 6.11-5.29-3.5-5.29 3.5 1.7-6.11-4.97-3.95 6.34-.28Z"/><text x="58" y="37" fill="#1a0d08" font-size="22" font-weight="800" text-anchor="middle">3</text></g><text x="36" y="112" fill="#fff4de" font-size="32" font-weight="800">doorbell-js</text><text x="36" y="168" fill="#f0c9a0" font-size="16">Verify Stripe, GitHub, Slack, Shopify,</text><text x="36" y="192" fill="#f0c9a0" font-size="16">Clerk webhook signatures in Node.js. HMAC</text><text x="36" y="216" fill="#f0c9a0" font-size="16">the raw bytes, not JSON.parse. Fixes…</text><g><rect width="120" height="28" x="36" y="248" fill="#3a1d10" rx="14"/><circle cx="50" cy="262" r="5" fill="#3178c6"/><text x="62" y="267" fill="#fff4de" font-size="13" font-weight="700">TypeScript</text></g><g><rect width="68" height="28" x="166" y="248" fill="#3a1d10" rx="14"/><text x="200" y="267" fill="#f0c9a0" font-size="12" font-weight="700" text-anchor="middle">github</text></g><g><rect width="52" height="28" x="242" y="248" fill="#3a1d10" rx="14"/><text x="268" y="267" fill="#f0c9a0" font-size="12" font-weight="700" text-anchor="middle">hmac</text></g><g><rect width="100" height="28" x="302" y="248" fill="#3a1d10" rx="14"/><text x="352" y="267" fill="#f0c9a0" font-size="12" font-weight="700" text-anchor="middle">javascript</text></g><g fill="#f0c9a0" font-size="13" font-weight="700"><text x="36" y="308">STARS</text><rect width="220" height="14" x="96" y="296" fill="#3a1d10" rx="7"/><rect width="82" height="14" x="96" y="296" fill="#ffb703" rx="7"><animate fill="freeze" attributeName="width" dur="0.9s" values="12;82"/></rect><text x="328" y="308">3</text><text x="36" y="334">FORKS</text><rect width="220" height="14" x="96" y="322" fill="#3a1d10" rx="7"/><rect width="28" height="14" x="96" y="322" fill="#ff7a18" rx="7"><animate fill="freeze" attributeName="width" dur="1.05s" values="12;28"/></rect><text x="328" y="334">0</text><text x="380" y="308">WATCH</text><text x="448" y="308" fill="#fff4de">3</text><text x="380" y="334">OPEN</text><text x="448" y="334" fill="#ffb703">repo →</text></g></g></g></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" width="560" height="390" role="img" aria-label="doorbell-js pinned card">
+  <defs>
+    <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a140c"/>
+      <stop offset="100%" stop-color="#1a0d08"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb703" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffb703" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="10" y="8" width="540" height="360" rx="30"/>
+    </clipPath>
+  </defs>
+  <rect x="10" y="22" width="540" height="360" rx="30" fill="#120804"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="3.40s" repeatCount="indefinite"/>
+    <rect x="10" y="8" width="540" height="360" rx="30" fill="url(#cardbg)" stroke="#ffb703" stroke-width="3"/>
+    <g clip-path="url(#clip)">
+      <rect x="-80" y="8" width="90" height="360" fill="url(#sweep)">
+        <animate attributeName="x" values="-90;560" dur="3.8s" begin="0.00s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g opacity="0.0">
+      <circle cx="48" cy="36" r="2.2" fill="#ffb703"/>
+      <animate attributeName="opacity" values="0;0.95;0" dur="2.8s" begin="0.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8; 0 -10; 0 8" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.0">
+      <circle cx="530" cy="42" r="3.2" fill="#ffb703"/>
+      <animate attributeName="opacity" values="0;0.95;0" dur="2.8s" begin="0.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8; 0 -10; 0 8" dur="3.4s" begin="0.4s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.0">
+      <circle cx="86" cy="250" r="4.2" fill="#ffb703"/>
+      <animate attributeName="opacity" values="0;0.95;0" dur="2.8s" begin="0.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8; 0 -10; 0 8" dur="3.4s" begin="0.8s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.0">
+      <circle cx="500" cy="268" r="2.2" fill="#ffb703"/>
+      <animate attributeName="opacity" values="0;0.95;0" dur="2.8s" begin="1.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8; 0 -10; 0 8" dur="3.4s" begin="1.2s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.0">
+      <circle cx="300" cy="28" r="3.2" fill="#ffb703"/>
+      <animate attributeName="opacity" values="0;0.95;0" dur="2.8s" begin="1.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8; 0 -10; 0 8" dur="3.4s" begin="1.6s" repeatCount="indefinite"/>
+    </g>
+    <g opacity="0.0">
+      <circle cx="410" cy="300" r="4.2" fill="#ffb703"/>
+      <animate attributeName="opacity" values="0;0.95;0" dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 8; 0 -10; 0 8" dur="3.4s" begin="0.2s" repeatCount="indefinite"/>
+    </g>
+    <g font-family="Trebuchet MS, Avenir Next, Segoe UI, sans-serif">
+      <rect x="36" y="32" width="92" height="28" rx="14" fill="#ffb703"/>
+      <text x="82" y="51" text-anchor="middle" font-size="12" font-weight="800" fill="#1a0d08" letter-spacing="1.4">PIN 01</text>
+      <g transform="translate(430 28)">
+        <rect x="0" y="10" width="94" height="52" rx="16" fill="#120804"/>
+        <rect x="0" y="4" width="94" height="52" rx="16" fill="#ffb703"/>
+        <path d="M22.00,21.00 L24.22,26.94 L30.56,27.22 L25.59,31.17 L27.29,37.28 L22.00,33.78 L16.71,37.28 L18.41,31.17 L13.44,27.22 L19.78,26.94 Z" fill="#1a0d08"/>
+        <text x="58" y="37" text-anchor="middle" font-size="22" font-weight="800" fill="#1a0d08">3</text>
+      </g>
+      <text x="36" y="112" font-size="32" font-weight="800" fill="#fff4de">doorbell-js</text>
+      <text x="36" y="168" font-size="16" fill="#f0c9a0">Verify Stripe, GitHub, Slack, Shopify,</text><text x="36" y="192" font-size="16" fill="#f0c9a0">Clerk webhook signatures in Node.js. HMAC</text><text x="36" y="216" font-size="16" fill="#f0c9a0">the raw bytes, not JSON.parse. Fixes…</text>
+      <g>
+      <rect x="36" y="248" width="120" height="28" rx="14" fill="#3a1d10"/>
+      <circle cx="50" cy="262" r="5" fill="#3178c6"/>
+      <text x="62" y="267" font-size="13" font-weight="700" fill="#fff4de">TypeScript</text>
+    </g><g>
+      <rect x="166" y="248" width="68" height="28" rx="14" fill="#3a1d10"/>
+      <text x="200.0" y="267" text-anchor="middle" font-size="12" font-weight="700" fill="#f0c9a0">github</text>
+    </g><g>
+      <rect x="242" y="248" width="52" height="28" rx="14" fill="#3a1d10"/>
+      <text x="268.0" y="267" text-anchor="middle" font-size="12" font-weight="700" fill="#f0c9a0">hmac</text>
+    </g><g>
+      <rect x="302" y="248" width="100" height="28" rx="14" fill="#3a1d10"/>
+      <text x="352.0" y="267" text-anchor="middle" font-size="12" font-weight="700" fill="#f0c9a0">javascript</text>
+    </g>
+      <g font-size="13" font-weight="700" fill="#f0c9a0">
+        <text x="36" y="308">STARS</text>
+        <rect x="96" y="296" width="220" height="14" rx="7" fill="#3a1d10"/>
+        <rect x="96" y="296" width="82" height="14" rx="7" fill="#ffb703">
+          <animate attributeName="width" values="12;82" dur="0.9s" fill="freeze"/>
+        </rect>
+        <text x="328" y="308">3</text>
+        <text x="36" y="334">FORKS</text>
+        <rect x="96" y="322" width="220" height="14" rx="7" fill="#3a1d10"/>
+        <rect x="96" y="322" width="28" height="14" rx="7" fill="#ff7a18">
+          <animate attributeName="width" values="12;28" dur="1.05s" fill="freeze"/>
+        </rect>
+        <text x="328" y="334">0</text>
+        <text x="380" y="308">WATCH</text>
+        <text x="448" y="308" fill="#fff4de">3</text>
+        <text x="380" y="334">OPEN</text>
+        <text x="448" y="334" fill="#ffb703">repo →</text>
+      </g>
+    </g>
+  </g>
+</svg>
