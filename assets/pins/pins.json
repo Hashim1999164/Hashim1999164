@@ -19,7 +19,7 @@
     "name": "rufusForMac",
     "description": "Simple Rufus for Mac. Built-in NTFS, downloads macOS, Windows, and Linux, and flashes all three with real Rufus options.",
     "url": "https://github.com/Hashim1999164/rufusForMac",
-    "stars": 5,
+    "stars": 4,
     "forks": 0,
     "watchers": 0,
     "language": "C",

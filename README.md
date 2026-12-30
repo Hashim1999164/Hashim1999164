@@ -6,7 +6,7 @@
 <img src="./assets/pins/scoreboard.svg" width="100%" alt="Pinned repo star board"/>
 
   <a href="https://github.com/Hashim1999164/doorbell-js"><img src="./assets/pins/card-doorbell-js.svg" width="48%" alt="doorbell-js pinned card, 3 stars"/></a>
-  <a href="https://github.com/Hashim1999164/rufusForMac"><img src="./assets/pins/card-rufusformac.svg" width="48%" alt="rufusForMac pinned card, 5 stars"/></a>
+  <a href="https://github.com/Hashim1999164/rufusForMac"><img src="./assets/pins/card-rufusformac.svg" width="48%" alt="rufusForMac pinned card, 4 stars"/></a>
 
 </div>
 <!-- PIN_WIDGETS_END -->
