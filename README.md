@@ -7,6 +7,7 @@
 
   <a href="https://github.com/Hashim1999164/doorbell-js"><img src="./assets/pins/card-doorbell-js.svg" width="48%" alt="doorbell-js pinned card, 3 stars"/></a>
   <a href="https://github.com/Hashim1999164/rufusForMac"><img src="./assets/pins/card-rufusformac.svg" width="48%" alt="rufusForMac pinned card, 4 stars"/></a>
+  <a href="https://github.com/Hashim1999164/MacBoot"><img src="./assets/pins/card-macboot.svg" width="48%" alt="MacBoot pinned card, 0 stars"/></a>
 
 </div>
 <!-- PIN_WIDGETS_END -->
@@ -17,7 +18,7 @@
 
 <div align="center">
 
-[<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=FFB703&center=true&vCenter=true&width=900&lines=Hashim+Khan;Pinned+builds+up+top;rufusForMac+and+doorbell-js;Open+source+on+GitHub" alt="Typing SVG" />](https://github.com/Hashim1999164)
+[<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=FFB703&center=true&vCenter=true&width=900&lines=Hashim+Khan;Pinned+builds+up+top;MacBoot,+rufusForMac,+doorbell-js;Open+source+on+GitHub" alt="Typing SVG" />](https://github.com/Hashim1999164)
 
 <p>
   <a href="https://www.linkedin.com/in/hashim-khan-953180175/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" loading="lazy" /></a>
@@ -719,6 +720,7 @@ English proficient · Urdu native
 
 <div align="center">
 
+<a href="https://github.com/Hashim1999164/MacBoot"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=MacBoot&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="MacBoot pin" loading="lazy" /></a>
 <a href="https://github.com/Hashim1999164/Hashim1999164"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=Hashim1999164&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="Hashim1999164 pin" loading="lazy" /></a>
 <a href="https://github.com/Hashim1999164/practicePersonal"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=practicePersonal&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="practicePersonal pin" loading="lazy" /></a>
 <a href="https://github.com/Hashim1999164/lockdownios"><img width="278" src="https://github-readme-stats-ten-gilt.vercel.app/api/pin/?username=Hashim1999164&repo=lockdownios&theme=omni&text_color=e8df7a&hide_border=true&bg_color=0000" alt="lockdownios pin" loading="lazy" /></a>

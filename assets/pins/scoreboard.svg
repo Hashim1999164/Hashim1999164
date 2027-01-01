@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Pinned star counts">
-  <rect width="1200" height="210" rx="28" fill="#14081f"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 262" width="1200" height="262" role="img" aria-label="Pinned star counts">
+  <rect width="1200" height="262" rx="28" fill="#14081f"/>
   <g font-family="Trebuchet MS, Avenir Next, Segoe UI, sans-serif">
     <text x="48" y="46" font-size="26" font-weight="800" fill="#fff4de">Star board</text>
     <text x="220" y="46" font-size="16" fill="#f0c9a0">each pinned repo, counted live</text>
@@ -18,6 +18,13 @@
         <animate attributeName="width" values="18;660" dur="1.1s" begin="0.12s" fill="freeze"/>
       </rect>
       <text x="980" y="151" font-size="18" font-weight="800" fill="#ff4d8d">4 ★</text>
+    </g><g>
+      <text x="48" y="204" font-size="18" font-weight="800" fill="#fff4de">MacBoot</text>
+      <rect x="280" y="182" width="680" height="28" rx="14" fill="#241433"/>
+      <rect x="280" y="182" width="40" height="28" rx="14" fill="#2ee6c5">
+        <animate attributeName="width" values="18;40" dur="1.1s" begin="0.24s" fill="freeze"/>
+      </rect>
+      <text x="980" y="203" font-size="18" font-weight="800" fill="#2ee6c5">0 ★</text>
     </g>
   </g>
 </svg>
