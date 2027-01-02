@@ -60,7 +60,7 @@
         <rect x="0" y="10" width="94" height="52" rx="16" fill="#04100e"/>
         <rect x="0" y="4" width="94" height="52" rx="16" fill="#2ee6c5"/>
         <path d="M22.00,21.00 L24.22,26.94 L30.56,27.22 L25.59,31.17 L27.29,37.28 L22.00,33.78 L16.71,37.28 L18.41,31.17 L13.44,27.22 L19.78,26.94 Z" fill="#061614"/>
-        <text x="58" y="37" text-anchor="middle" font-size="22" font-weight="800" fill="#061614">0</text>
+        <text x="58" y="37" text-anchor="middle" font-size="22" font-weight="800" fill="#061614">2</text>
       </g>
       <text x="36" y="112" font-size="32" font-weight="800" fill="#e9fffa">MacBoot</text>
       <text x="36" y="168" font-size="16" fill="#a9ddd3">Make a bootable macOS USB installer on</text><text x="36" y="192" font-size="16" fill="#a9ddd3">Windows 10/11, without a Mac. Free, open</text><text x="36" y="216" font-size="16" fill="#a9ddd3">source. Early test version: drives are…</text>
@@ -81,10 +81,10 @@
       <g font-size="13" font-weight="700" fill="#a9ddd3">
         <text x="36" y="308">STARS</text>
         <rect x="96" y="296" width="220" height="14" rx="7" fill="#12332e"/>
-        <rect x="96" y="296" width="28" height="14" rx="7" fill="#2ee6c5">
-          <animate attributeName="width" values="12;28" dur="0.9s" fill="freeze"/>
+        <rect x="96" y="296" width="64" height="14" rx="7" fill="#2ee6c5">
+          <animate attributeName="width" values="12;64" dur="0.9s" fill="freeze"/>
         </rect>
-        <text x="328" y="308">0</text>
+        <text x="328" y="308">2</text>
         <text x="36" y="334">FORKS</text>
         <rect x="96" y="322" width="220" height="14" rx="7" fill="#12332e"/>
         <rect x="96" y="322" width="28" height="14" rx="7" fill="#7af0dc">

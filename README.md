@@ -7,7 +7,7 @@
 
   <a href="https://github.com/Hashim1999164/doorbell-js"><img src="./assets/pins/card-doorbell-js.svg" width="48%" alt="doorbell-js pinned card, 3 stars"/></a>
   <a href="https://github.com/Hashim1999164/rufusForMac"><img src="./assets/pins/card-rufusformac.svg" width="48%" alt="rufusForMac pinned card, 4 stars"/></a>
-  <a href="https://github.com/Hashim1999164/MacBoot"><img src="./assets/pins/card-macboot.svg" width="48%" alt="MacBoot pinned card, 0 stars"/></a>
+  <a href="https://github.com/Hashim1999164/MacBoot"><img src="./assets/pins/card-macboot.svg" width="48%" alt="MacBoot pinned card, 2 stars"/></a>
 
 </div>
 <!-- PIN_WIDGETS_END -->

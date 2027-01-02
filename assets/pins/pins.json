@@ -35,7 +35,7 @@
     "name": "MacBoot",
     "description": "Make a bootable macOS USB installer on Windows 10/11, without a Mac. Free, open source. Early test version: drives are verified file by file, and working on mac machines",
     "url": "https://github.com/Hashim1999164/MacBoot",
-    "stars": 0,
+    "stars": 2,
     "forks": 0,
     "watchers": 0,
     "language": "C#",
